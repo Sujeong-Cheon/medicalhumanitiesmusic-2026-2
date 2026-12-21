@@ -20,9 +20,9 @@ I would like Erik Satie’s [*Gymnopédie No. 1*](https://www.youtube.com/watch?
 
 1. Q1: How does the song’s shift from a restrained opening to a more intense sound convey the feelings Diana misses in “I Miss the Mountains”? 'Week 3'
 
-2. Q2:  If we consider the musical build-up in Q1 through the course concept of the musical expression of suffering, does the song convey the complexity of Diana’s experience, or does making the suffering beautiful risk simplifying it? 'Week 6'
+2. Q2: If we consider the musical build-up in Q1 through the course concept of the musical expression of suffering, when audiences experience catharsis or a thrill, does that mean Diana’s suffering has been conveyed, or are they simply consuming music made pleasant to hear? Does the song convey the complexity of Diana’s experience, or does making her suffering beautiful risk simplifying it? 'Week 6'
 
-3. Q3: Considering [Keys to the Heart](./jung-jaehwan.md) and Diana’s song together, how should society receive communication from people whose speech or emotional expression differs from what is considered typical? And what needs to change so that they are not expected to prove their dignity through exceptional musical talent or achievement? 'Week 15'
+3. Q3: Considering [Keys to the Heart](./jung-jaehwan.md) and Diana’s song together, given that songs are a way for characters to speak in musicals, how is hearing Diana’s song as a “special talent” different from hearing it as a way of expressing her thoughts and feelings? How should society receive communication from people whose speech or emotional expression differs from what is considered typical? And what needs to change so that they are not expected to prove their dignity through exceptional musical talent or achievement? 'Week 15'
 
 Why this question matters: This question helps us hear Jintae’s piano performance and Diana’s song not merely as “inspiring music about overcoming disability,” but as an invitation to reflect on how society listens to and respects people who communicate in different ways.
  
@@ -41,9 +41,9 @@ Why this question matters: This question helps us hear Jintae’s piano performa
 
 1. Q1: 《I Miss the Mountains》에서 절제된 도입부가 점차 강렬해지는 소리의 변화는 다이애나가 그리워하는 감정을 어떻게 들려주는가? 'Week 3'
 
- 2. Q2: Q1에서 살펴본 음악의 고조를 수업에서 다룬 고통의 음악적 표현이라는 개념으로 생각할 때, 이 곡은 다이애나의 복잡한 경험을 충분히 전달하는가, 아니면 고통을 아름답게 다듬어 단순화할 위험도 있는가? 'Week 6'
+ 2. Q2: Q1에서 살펴본 음악의 고조를 수업에서 다룬 고통의 음악적 표현이라는 개념으로 생각할 때, 관객이 전율이나 카타르시스를 느끼는 것은 다이애나의 복잡한 경험을 듣고 이해하는 데 도움이 되는가, 아니면 그녀의 고통을 아름답고 소비하기 쉬운 것으로 만들 위험이 있는가? 'Week 6'
 
-3. Q3: [《그것만이 내 세상》](./jung-jaehwan.md)과 다이애나의 노래를 함께 생각할 때, 사회는 말이나 감정 표현이 규범적인 방식과 다른 사람들의 소통을 어떻게 받아들여야 할까? 또 그들의 존엄을 특별한 음악적 재능이나 성취로 증명하도록 요구하지 않으려면 무엇이 달라져야 할까? 'Week 15'
+3. Q3: [《그것만이 내 세상》](./jung-jaehwan.md)과 다이애나의 노래를 함께 생각할 때, 뮤지컬에서 노래가 인물의 말하기 방식이라는 점을 고려하면 다이애나의 노래를 ‘특별한 재능’으로 듣는 것과 그녀의 생각과 감정을 전하는 말로 듣는 것은 어떻게 다른가? 사회는 말이나 감정 표현이 규범적인 방식과 다른 사람들의 소통을 어떻게 받아들여야 하는가? 또 그들의 존엄을 특별한 음악적 재능이나 성취로 증명하도록 요구하지 않으려면 무엇이 달라져야 하는가? 'Week 15'
 
 이 질문이 중요한 이유: 이 질문을 붙들면 진태의 피아노 연주와 다이애나의 노래를 ‘장애를 극복한 감동적인 음악’으로만 소비하지 않고, 서로 다른 방식으로 소통하는 사람들의 목소리를 사회가 어떻게 듣고 존중하는지 돌아보게 된다.
 
