@@ -5,7 +5,7 @@ Genre: Rock Musical
 Music: I Miss the Mountains
 Composer: Tom Kitt (1974–)  
 Disease: Bipolar disorder  
-ICD-11: F31.9
+ICD: F31.9
 ---
 
 # Next to Normal
