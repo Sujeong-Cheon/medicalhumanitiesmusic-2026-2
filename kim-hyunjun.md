@@ -5,7 +5,7 @@ Genre: Film
 Director: Tom Hooper
 Music: "Symphony No. 7 in A major, Op. 92, II. Allegretto"
 Composer: "Ludwig van Beethoven (1770–1827)"
-Disability: Stuttering
+Disease: Stuttering
 ICD: "6A01.1"
 ---
 
