@@ -21,6 +21,14 @@ The patient's illness narrative in *Death and Transfiguration* begins in chaos a
 ## My Funeral Music
 At my funeral, I would like to hear the first movement of Johannes Brahms's [Ein deutsches Requiem, "Selig sind, die da Leid tragen"](https://www.youtube.com/watch?v=ZXU9vqVdudM&t=44s). Unlike the traditional Latin requiem, which prays for the soul of the dead, this piece opens with the words "Blessed are they that mourn, for they shall be comforted," speaking directly to the living. Rather than promising a radiant salvation beyond death, it acknowledges the grief of loss as it is and quietly stays beside it. Since a funeral is a place more for those who remain than for the one who leaves, I hope this music will be heard not as a tribute to me but as comfort for their sorrow.
 
+## My Questions
+
+1. Q1: Why must the brass melody that bursts out in the struggle scene turn into a calm, radiant sound in the final transfiguration? Where do the patient's labored breathing and pain go in between? `Week 6`
+2. Q2: If this structure, which seals chaos into an orderly transfiguration, is a restitution narrative in Frank's sense, is its ending a meaning the patient finds for himself, or one added from outside by a twenty-four-year-old composer who had not faced death and by listeners who cannot bear the chaos? `Week 13`
+3. Q3: Do we expect sick people, like [Violetta](./lee-seunghyeon.md), to die beautifully and peacefully? If one day I stand beside someone close to me at the end, will I be able to hear their pain, or only the comfort I want to hear? `Week 14`
+
+Why these questions matter: The beautiful deaths that art has portrayed can become our expectations of real dying, making it harder for sick people to show their pain as it is. To ask how music makes death beautiful is, in the end, to ask whether we can stay beside someone at the end and hear their pain without turning away.
+
 # 죽음과 변용
 
 리하르트 슈트라우스의 교향시 [《죽음과 변용》](https://www.youtube.com/watch?v=BlmAuzntcZM)(1889)은 한 사람의 죽음과 변용을 네 부분으로 그린다. 곡은 환자의 병명을 밝히지 않기 때문에 표의 Disease 칸은 "Unspecified cause of death"로 적었다. 곡은 환자의 불규칙한 심장 박동 같은 당김음 리듬으로 시작한다. 이어 현악기가 무겁게 음악을 끌고 가며 마지막 숨결과 죽음의 그림자를 드리운다. 사투 부분에서는 금관의 선율이 터져 나온다. 병에 지친 환자가 삶에 대한 집착으로 죽음에 저항하는 듯하다. 그 뒤 음악은 지나온 삶을 돌아보며 끝을 받아들이고, 마침내 고통에서 벗어난 장엄한 변용에 이른다. 슈트라우스는 이 곡을 스물네 살에 썼다. 곡에는 바그너에게서 이어진 후기 낭만주의, 곧 죽음을 끝이 아니라 구원과 초월로 상상하던 시선이 담겨 있다. 이 시선 속에서 죽음은 두려운 것이 아니라 찬란한 다음 단계다. 임종의 고통이 아름다운 선율로 다듬어지면 더 이상 어두운 이야기가 아니다. 이 아름다움은 두 방향으로 작용한다. 죽음에 품위 있는 형태를 부여해 듣는 이를 위로하지만, 바로 그 아름다움이 그려 내려던 고통을 덮어 환자의 고통을 음악 속으로 사라지게 하기도 한다.
@@ -33,3 +41,11 @@ At my funeral, I would like to hear the first movement of Johannes Brahms's [Ein
 
 ## 나의 장례식 음악
 내 장례식에서는 브람스의 [《독일 레퀴엠》 중 「슬퍼하는 자는 복이 있나니」](https://www.youtube.com/watch?v=ZXU9vqVdudM&t=44s)가 연주되었으면 한다. 죽은 이의 영혼을 위해 기도하는 전통적인 라틴어 레퀴엠과 달리, 이 곡은 "슬퍼하는 자는 복이 있나니, 그들이 위로를 받을 것임이요"라는 구절로 시작하며 살아남은 이들에게 말을 건넨다. 죽음 너머의 찬란한 구원을 약속하기보다, 상실의 슬픔을 있는 그대로 인정하고 그 곁에 조용히 머문다. 장례식은 떠나는 사람보다 남는 사람을 위한 자리이기에, 이 음악이 나를 기리는 곡이기보다 남은 이들의 슬픔을 어루만지는 위로로 들렸으면 한다.
+
+## 나의 질문
+
+1. Q1: 사투 장면에서 터져 나오던 금관 선율은 왜 마지막 변용에서 고요하고 찬란한 소리로 바뀌어야 했을까? 그 사이에서 환자의 가쁜 숨과 통증은 어디로 사라졌을까? `Week 6`
+2. Q2: 혼돈을 질서 있는 변용으로 봉합하는 이 구조가 프랭크가 말한 복원 서사라면, 그 결말은 환자가 스스로 찾은 의미일까, 아니면 죽음을 겪어 보지 않은 스물네 살의 작곡가와 혼돈을 견디지 못하는 듣는 이가 바깥에서 덧붙인 의미일까? `Week 13`
+3. Q3: 우리는 아픈 사람에게도 [비올레타](./lee-seunghyeon.md)처럼 아름답고 평온한 죽음을 기대하고 있지 않은가? 언젠가 내가 가까운 사람의 마지막 곁에 서게 된다면, 나는 그 사람의 고통을 들을 수 있을까, 아니면 내가 듣고 싶은 위로만 듣게 될까? `Week 14`
+
+이 질문이 중요한 이유: 예술이 그려 온 아름다운 죽음은 실제 임종을 바라보는 우리의 기대가 되어, 아픈 사람이 자기 고통을 있는 그대로 드러내기 어렵게 만들 수 있다. 음악이 죽음을 어떻게 아름답게 만드는지 묻는 일은, 결국 우리가 누군가의 마지막 곁에서 그 사람의 고통을 외면하지 않고 들을 수 있는지를 묻는 일이다.

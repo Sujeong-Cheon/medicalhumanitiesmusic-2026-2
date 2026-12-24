@@ -22,6 +22,16 @@ Mama Coco's illness narrative can be understood as a transition from a chaos nar
 
 I would like IU's ["Love wins all"](https://www.youtube.com/watch?v=JleoAppaxi0) to be played at my funeral. I believe that love is the most precious emotion human beings can experience. This song reminds me that love can transcend pain, despair, and even death. Through this song, I want to leave a message to my family and friends that love is the most valuable thing in life. I hope they continue to cherish and share love throughout their lives.
 
+## My Questions
+
+1. Q1: Why does Mama Coco begin to remember her father when Miguel sings "Remember Me"? `Week 3`
+
+2. Q2: As in [Keys to the Heart](./lee-jungsu.md), how can music express emotions and memories that are difficult to communicate through words? `Week 6`
+
+3. Q3: How can we use music to recognize the present emotions of people with dementia and respect their dignity, even when their memories do not return? `Week 15`
+
+Why these questions matter: These questions encourage me to understand people with dementia not only as patients but also as individuals with meaningful emotions, memories, and relationships.
+
 # 코코
 
 <img src="./lee-jooeun.png" alt="오래된 가족 사진첩에서 빛나는 음표가 흘러나오며 음악이 희미해진 기억을 다시 연결하는 모습을 표현한다." style="width:50%;" />
@@ -35,3 +45,13 @@ I would like IU's ["Love wins all"](https://www.youtube.com/watch?v=JleoAppaxi0)
 ## 나의 장례식 음악
 
 내 장례식에서는 아이유의 [「Love wins all」](https://www.youtube.com/watch?v=JleoAppaxi0)이 연주되었으면 한다. 나는 사랑이 인간이 느낄 수 있는 가장 소중한 감정이라고 생각한다. 이 곡은 사랑이 고통과 절망, 나아가 죽음까지도 초월할 수 있음을 느끼게 해 준다. 이 음악을 통해 가족과 친구들에게 삶에서 가장 가치 있는 것은 사랑이라는 메시지를 남기고 싶다. 내가 떠난 후에도 그들이 사랑을 소중히 여기고 아낌없이 나누며 살아가기를 바란다.
+
+## 나의 질문
+
+1. Q1: 미겔이 'Remember Me'를 부를 때 마마 코코는 왜 아버지를 다시 기억하기 시작할까? `Week 3`
+
+2. Q2: [그것만이 내 세상](./lee-jungsu.md)에서처럼 음악은 말로 전달하기 어려운 감정과 기억을 어떻게 표현할 수 있을까? `Week 6`
+
+3. Q3: 기억이 돌아오지 않더라도 음악을 통해 치매 환자의 현재 감정에 주목하고 그들의 존엄성을 존중하려면 어떻게 해야 할까? `Week 15`
+
+이 질문이 중요한 이유: 치매 환자를 단순히 질병을 가진 환자가 아니라 소중한 감정과 기억, 인간관계를 지닌 한 사람으로 바라볼 수 있기 때문이다.

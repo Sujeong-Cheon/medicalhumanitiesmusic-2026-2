@@ -18,15 +18,21 @@ Chowon plays Chopin's Waltz in D-flat major, Op. 64 No. 1 (see [a performance by
 
 <img src="./lee-gyuhwa.png" alt="A child with ear defenders playing the piano in a room decorated with marathon medals and running memorabilia" style="width:25%;" />
 
-Chowon's illness narrative in Marathon does not stay within a single type but moves from restitution through chaos toward quest. While his mother Kyeong-sook sets a sub-three-hour marathon as her goal to make him run like everyone else, the story takes the form of restitution, but when the coach Jeong-wook tells her not to confuse a child's love with obsession, her plan collapses and the narrative tilts toward chaos. The scene in which Chowon sits at the piano and plays Chopin's Waltz in D-flat major, Op. 64 No. 1 is the ground for reading this shift toward quest. In this scene music becomes a channel through which Chowon expresses, in regular rhythm, what he cannot say in words, and it shows him as the subject of his own story in a way that differs from the restitution standards of record and speed. Music is thus not a backdrop but the device that turns the direction of the narrative from chaos toward quest.
+Chowon's illness narrative in *Marathon* does not stay within a single type but moves from restitution through chaos toward quest. While his mother Kyeong-sook sets a sub-three-hour marathon as her goal to make him run like everyone else, the story takes the form of restitution, but when the coach Jeong-wook tells her not to confuse a child's love with obsession, her plan collapses and the narrative tilts toward chaos. The scene in which Chowon sits at the piano and plays Chopin's Waltz in D-flat major, Op. 64 No. 1 is the ground for reading this shift toward quest. In this scene music becomes a channel through which Chowon expresses, in regular rhythm, what he cannot say in words, and it shows him as the subject of his own story in a way that differs from the restitution standards of record and speed. Music is thus not a backdrop but the device that turns the direction of the narrative from chaos toward quest.
 
 ## My Funeral Music
 
 At my funeral, I would like Akdong Musician's ["Orae Nal Orae Bam" (Long Days, Long Nights)](https://www.youtube.com/watch?v=wEQpfil0IYA) to be played. I listened to this song during my school years, when I worried a great deal about my studies, and it comforted me every time. One line in the lyrics says that the singer truly loved someone for a long, long time, and that is exactly what I most want to say to everyone who comes to my funeral. I hope the song can be my last greeting to all the people who came to remember me.
 
+## My Questions
+
+1. Q1: Chowon's fast, regular waltz figures resemble the repetition and order of his daily life; does this sound reveal his inner world, or does it only make him easier for an audience to admire? `Week 3`
+2. Q2: If playing is a joy in itself for Chowon but the people around him, including his mother, take it as an achievement, whose perspective should decide whether his playing is read as a restitution narrative or a quest narrative in Frank's sense? `Week 13`
+3. Q3: Without talent as the device that makes a disabled person's sound worth hearing, what would have to change, in the film and in me, for that sound to find a place to be heard? (This connects to the question about whether a disabled person is accepted only when talented, raised in the [*Keys to the Heart*](./lee-jungsu.md) entry.) `Week 15`
+Why these questions matter: Holding these questions lets me hear Chowon's playing not as a verdict of "talent" but as the way one person meets the world. They also make me ask whether it is Chowon, his mother, or the audience who decides which narrative his playing belongs to.
 # 말아톤
 
-정윤철 감독의 『말아톤』(2005)에서 자폐성 장애를 가진 스무 살 청년 초원(정신 연령 다섯 살)은 쇼팽(Frédéric Chopin, 1810~1849)의 「왈츠 Op. 64 No. 1(강아지 왈츠)」을 피아노로 연주한다. 이 곡은 기악곡이라 가사가 없다. 얼룩말을 좋아하고 운동장에서는 달리기를 좋아하는 초원은 전직 마라톤 선수였던 코치와 함께 풀코스 완주를 준비하고, 어머니는 세상의 시선으로부터 아들을 지키려 애쓴다. 빠르고 규칙적인 왈츠의 음형은 초원의 일상을 지탱하는 반복과 질서를 닮아, 음악은 그의 자폐를 결핍이 아닌 하나의 일관된 내면세계로 보여 준다. 그러나 같은 화려한 연주가 초원을 재능 있는 "특별한 사람"으로만 보이게 할 위험도 있어, 이 음악이 그의 경험을 드러내는지 아니면 관객이 감탄하기 쉽게 만드는지를 묻게 한다.
+정윤철 감독의 《말아톤》(2005)에서 자폐성 장애를 가진 스무 살 청년 초원(정신 연령 다섯 살)은 쇼팽(Frédéric Chopin, 1810~1849)의 「왈츠 Op. 64 No. 1(강아지 왈츠)」을 피아노로 연주한다. 이 곡은 기악곡이라 가사가 없다. 얼룩말을 좋아하고 운동장에서는 달리기를 좋아하는 초원은 전직 마라톤 선수였던 코치와 함께 풀코스 완주를 준비하고, 어머니는 세상의 시선으로부터 아들을 지키려 애쓴다. 빠르고 규칙적인 왈츠의 음형은 초원의 일상을 지탱하는 반복과 질서를 닮아, 음악은 그의 자폐를 결핍이 아닌 하나의 일관된 내면세계로 보여 준다. 그러나 같은 화려한 연주가 초원을 재능 있는 "특별한 사람"으로만 보이게 할 위험도 있어, 이 음악이 그의 경험을 드러내는지 아니면 관객이 감탄하기 쉽게 만드는지를 묻게 한다.
 
 
 
@@ -43,4 +49,10 @@ At my funeral, I would like Akdong Musician's ["Orae Nal Orae Bam" (Long Days, L
 
 내 장례식에서는 악동뮤지션의 [「오랜 날 오랜 밤」](https://www.youtube.com/watch?v=wEQpfil0IYA)이 연주되었으면 한다. 내가 좋아하는 노래이다. 이 곡은 학창 시절 학업에 대한 고민이 많을 때 즐겨 들었던 노래로, 들을 때마다 큰 위로를 받았다. 또한 오랜 시간 동안 정말 사랑했다고 고백하는 가사는 내가 장례식에 온 사람들에게 가장 해 주고 싶은 말이기도 하다. 그래서 이 곡이 나를 기억하러 와 준 모든 사람에게 전하는 마지막 인사가 되었으면 한다.
 
+## 나의 질문
 
+1. Q1: 빠르고 규칙적인 왈츠의 음형은 초원의 일상을 지탱하는 반복과 질서를 닮았는데, 이 소리는 초원의 내면을 드러내는 것일까, 아니면 관객이 감탄하기 쉽게 만드는 장치일까? `Week 3`
+2. Q2: 초원에게는 연주 자체가 즐거움이지만 어머니를 비롯한 주변 사람들은 이를 성과로 받아들인다면, 이 연주를 프랭크가 말한 복원 서사로 읽을지 탐구 서사로 읽을지는 누구의 관점으로 정해야 하는가? `Week 13`
+3. Q3: 재능이라는 장치가 없어도 장애가 있는 사람의 소리가 들릴 자리가 생기려면, 영화와 나에게는 무엇이 달라져야 하는가? (재능이 있어야 받아들여지는가를 물은 [《그것만이 내 세상》 항목](./lee-jungsu.md)의 질문과 이어진다.) `Week 15`
+
+이 질문이 중요한 이유: 이 질문들을 붙들면 초원의 연주를 '재능'이라는 평가가 아니라 한 사람이 세상과 만나는 방식으로 듣게 된다. 또한 그 연주를 어떤 서사로 읽을지가 초원, 어머니, 관객 중 누구의 몫인지 되묻게 된다.

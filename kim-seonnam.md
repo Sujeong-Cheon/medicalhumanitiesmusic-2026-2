@@ -20,6 +20,14 @@ Read through Arthur Frank's three types of illness narrative, David's story is t
 
 At my funeral, I would like Wang OK's ["Before Spring Ends"](https://www.youtube.com/watch?v=tX4rUDi_ER4) to be played, in [the cover version on the YouTube channel 나의 노래 메모장](https://www.youtube.com/watch?v=4nQTv3v9QjE) through which I first came to know the song. It is sung by someone who feels the end approaching and asks whether all the laughter and tears they shared can help them face it. The song does not hide the sadness: it admits that the song itself will end, the day will pass, and even jewels stop shining once the sun goes down. Yet it closes with the image of two distant waters, the Arctic Ocean and the Nile, mingling in the same cloud, and a simple wish to be held once more before spring ends. I want the people who come to my funeral to hear it not only as a farewell but as a promise that, however far we wander, every path leads home.
 
+## My Questions
+
+1. Q1: When the orchestra fades in the competition scene and only David's breathing and the keys remain, what am I actually hearing: the sound of his suffering, or the film's imagining of it? `Week 6`
+2. Q2: If that moment is the chaos that, in Frank's sense, cannot be told, where does that chaos go when the film moves on to let "Flight of the Bumblebee" announce his recovery? `Week 13`
+3. Q3: When I am moved by David's brilliant playing, am I listening beside him as a witness, or watching his suffering as a spectacle? And where do I stand when I hear his joy in [the trampoline scene of the same film](./kim-yeeun.md)? `Week 15`
+
+Why these questions matter: Holding on to them, I no longer hear the music of *Shine* only as the sound of a genius overcoming illness, but try to listen also for the silent years that never found a sound.
+
 # 샤인
 
 <img src="./kim-seonnam.png" alt="어두운 무대 위 그랜드피아노 한 대에만 조명이 비치고, 악보들이 빛 속으로 흩날린다. 비어 있는 피아노 의자와 길게 드리운 그림자, 텅 빈 객석이 어둠 속에 놓여 있다." style="width:50%;" />
@@ -31,3 +39,11 @@ At my funeral, I would like Wang OK's ["Before Spring Ends"](https://www.youtube
 ## 나의 장례식 음악
 
 내 장례식에서는 왕옥(Wang OK)의 [「Before Spring Ends」](https://www.youtube.com/watch?v=tX4rUDi_ER4)가, 내가 이 곡을 처음 알게 된 [유튜브 채널 '나의 노래 메모장'의 커버 버전](https://www.youtube.com/watch?v=4nQTv3v9QjE)으로 흘러나왔으면 한다. 이 노래는 끝이 다가오는 것을 느끼는 화자가 함께 웃고 울었던 순간들이 끝을 마주하는 데 힘이 되어 줄 수 있는지 묻는 노래다. 노래는 슬픔을 감추지 않는다. 노래도 언젠가 끝나고, 하루는 지나가며, 해가 지면 보석도 빛을 잃는다는 것을 담담히 인정한다. 그러나 마지막에는 북극해와 나일강처럼 멀리 떨어진 물도 결국 같은 구름 속에서 섞인다는 이미지와 함께, 봄이 끝나기 전에 한 번만 더 안아 달라는 소박한 바람으로 끝난다. 내 장례식에 온 사람들이 이 곡을 작별 인사로만이 아니라, 우리가 아무리 멀리 떠돌아도 모든 길은 결국 집으로 이어진다는 약속으로 들어 주었으면 한다.
+
+## 나의 질문
+
+1. Q1: 경연 장면에서 오케스트라가 사라지고 숨소리와 건반 소리만 남을 때, 나는 데이비드가 겪는 고통의 소리를 듣는 것인가, 아니면 영화가 그 고통을 상상해 만들어 낸 소리를 듣는 것인가? `Week 6`
+2. Q2: 그 순간이 프랭크가 말한 '이야기할 수 없는' 혼돈이라면, 영화가 곧이어 「왕벌의 비행」으로 그의 회복을 알릴 때 그 혼돈은 어디로 사라지는가? `Week 13`
+3. Q3: 데이비드의 화려한 연주에 감동할 때 나는 그의 곁에서 듣는 증인인가, 그의 고통을 볼거리로 구경하는 관객인가? 그리고 같은 영화의 [트램펄린 장면](./kim-yeeun.md)에서 그의 기쁨을 들을 때 나는 어디에 서 있는가? `Week 15`
+
+이 질문이 중요한 이유: 이 질문을 붙들면 《샤인》의 음악을 천재가 병을 이겨 낸 소리로만 듣지 않고, 끝내 소리를 얻지 못한 침묵의 세월까지 함께 들으려는 자리에 서게 된다.

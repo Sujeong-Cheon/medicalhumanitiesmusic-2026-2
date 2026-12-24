@@ -29,6 +29,12 @@ The song I would like played at my funeral is Gift by Park Hyo-shin. The track i
 
 <img Style="width:75%;" alt="여자가 부르는 노래가 마이크로 인해 변형되어 들려 좌절하는 남자 " src="haeyong-jen.png" />
 
+# My Questions
+Q1: Isn't the meaning a sound conveys more important than the format or way in which we hear it? 'Week 8'
+Q2: Could feeling disappointed about not being able to hear sound through the ears stem from fixed conventions—much like feeling disappointed about not taking the "proper posture"? 'Week 12'
+Q3: Could the belief that sound must only be heard through the ears be a reflection of our society's idea of [normality](./kim-bokyoung.md)? 'Week 3'
+Why these questions matter: Thinking that we must hear sound through the ears may lead us to draw a rigid divide between people with disabilities and non-disabled people, turning difference into something seen as "wrong." Asking these questions also helps us view people with disabilities with less prejudice.
+
 # 해용-전.md
 
 한글 버전
@@ -48,3 +54,9 @@ Marguerite Monno, René Rouzaud [ Cet Anneau D'or ],(https://www.youtube.com/wat
 
 # 나의 장례식 음악
 내가 장례식에서 틀었으면 하는 음악은 박효신의 <gift> 라는 곡이다. 해당 곡은 박효신의 따뜻한 톤이 특징인 곡이며, 전반적으로 밝고 희망적인 느낌을 많이 담아내고 있다. 특히 노래의 주제가 '오늘을 사랑하자'이기 때문에, 비록 하루하루가 고될 지라도, 그 역시 죽음 앞에서는 소중한 하루라는 느낌을 받을 수 있을 것 같았다. 또한 이 곡을 장례식에 참석한 사람들에게 해주고 싶었으며, 그 이유는 지치고 힘들 때 이 곡을 듣고 그 사람의 하루가 위로가 되었으면 좋겠다고 생각했기 때문이다. (https://www.youtube.com/watch?v=haM03BYST8c)
+
+# 나의 질문
+Q1: 소리를 어떤 형식으로 듣는 것인지보다는 어떤 의미를 전달하는 지가 더 중요한 것이 아닐까? 'Week 8'
+Q2: 소리를 귀로 들을 수 없다고 하여 실망하는 것은 어쩌면 '올바른 자세'를 하지 못해 실망하는 것처럼 정해진 관념 때문인 것이 아닐까? 'Week 12'
+Q3: 어쩌면 소리는 귀로만 들어야만 정상이라고 생각하는 것이 우리 사회의 [정상성](./kim-bokyoung.md) 아닐까? 'Week 3'
+이 질문이 중요한 이유 : 어쩌면 귀로 소리를 들어야만 한다고 생각하는 것이 우리 마음속에서 장애인과 비장애인을 엄격히 나누고, 다름을 틀림으로 받아들이는 결과를 낳을 지도 모른다. 또한 해당 질문을 통해 보다 편견 없이 장애인들을 바라볼 수 있게 된다. 

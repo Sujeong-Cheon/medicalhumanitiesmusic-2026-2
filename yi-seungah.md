@@ -2,7 +2,7 @@
 Title: CODA
 Year: 2021
 Genre: Film
-Music: Both with side
+Music: Both side, Now
 Composer: Joni Mitchell (1943–present)
 Disability: Deafness
 ICD-11 Code: AB52 — Deafness not otherwise specified
@@ -30,6 +30,28 @@ Of Frank’s three narrative types, I think the story of Ruby and her family in 
 
 I would love for [“Remember Me (Reunion)”](https://www.youtube.com/watch?v=A0azOIk0Kvg) from *Coco* to be played at my funeral. I think of Coco, in that moment, quietly joining in with Miguel to sing. Listening to her sing the song her father sang to her when she was a child gives me peace that in some way, after we’re gone, we remain inside those we loved. I hope one day, the next time my family and friends hear or think of this song, they can also think of me.
 
-## 내 장례식에서 틀고 싶은 노래
+## My Questions
+
+1. Q1. At her Berklee audition in *CODA*, Ruby spots her family in the audience and begins signing the lyrics as she sings “Both Sides, Now.” In that moment, what might the same song say to the judges, and what might it say to her family? `Week 11`
+
+2. Q2. Reading this scene through Frank’s idea of a quest narrative, I notice that Ruby, who has spent years interpreting other people’s words for her family, now signs to tell them how she feels. If we revisit this scene from her family’s seats, what side of Ruby might they be seeing for the first time? `Week 13`
+
+3. Q3. I think of Ruby’s family watching her hands alongside the moment when the sounds of war fade in [a classmate’s entry on Metallica’s “One”](./ahn-wonui.md). When someone shares an experience in a way that is unfamiliar to me, what do I see or hear that makes me feel I can say I understand how they feel? `Week 15`
+
+**Why these questions matter**  
+When I first watched the audition, I focused on Ruby telling her family how she felt. Trying to imagine the scene from their seats made me wonder whether I had assumed that what moved me was also what moved them.
+
+## 나의 장례식 음악
 
 내 장례식에는 영화 《코코》의 [「Remember Me (Reunion)」](https://www.youtube.com/watch?v=A0azOIk0Kvg)가 들렸으면 좋겠다. 이 곡에서 가장 기억에 남는 장면은 미겔이 부르는 노래에 코코가 조용히 따라 부르기 시작하는 부분이다. 아주 오래 전 아버지가 불렀던 노래를 딸이 이어 부르는 것을 보면서, 누군가가 사라진 후에도 그와 공유했던 무엇인가가 내 속에 남아 있다고 생각한다. 내가 사라진 후에도 가족이나 친구들이 갑자기 이 노래를 흥얼거리면서, 잠깐 나와 함께 노래하는 듯한 느낌이 들었으면 좋겠다.
+
+## 나의 질문
+
+1. Q1. 《CODA》의 버클리 음대 오디션에서 루비는 객석에 앉은 가족을 발견하고 「Both Sides, Now」를 부르며 수어로도 가사를 전한다. 그 순간 같은 노래가 심사위원에게는 어떤 말로, 가족에게는 어떤 말로 다가갈까? `Week 11`
+
+2. Q2. 프랭크의 ‘탐구 서사’라는 관점에서 보면, 늘 가족에게 다른 사람의 말을 통역해 주던 루비가 이번에는 수어로 자기 마음을 전한다는 점이 눈에 띈다. 객석에 앉은 가족의 입장에서 이 장면을 다시 본다면, 이들은 그동안 알지 못했던 루비의 어떤 모습을 마주하게 될까? `Week 13`
+
+3. Q3. 루비의 손을 바라보는 가족과 [메탈리카의 「One」을 다룬 글](./ahn-wonui.md)에서 전쟁 소리가 잦아드는 순간을 함께 떠올려 본다. 누군가 내게 낯선 방식으로 자기 경험을 전할 때, 나는 무엇을 보고 들은 뒤에 그 사람의 마음을 이해했다고 말하는 걸까? `Week 15`
+
+**이 질문이 중요한 이유**  
+오디션 장면을 처음 봤을 때 나는 루비가 가족에게 마음을 전했다는 데 집중했다. 그런데 객석에 앉은 가족이 무엇을 느꼈을지 생각해 보니, 내가 감동한 이유를 가족의 마음으로도 여기고 있었는지 돌아보게 됐다.

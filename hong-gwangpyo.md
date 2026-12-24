@@ -18,6 +18,16 @@ The symphonic poem [*Don Quixote*](https://youtu.be/5PvCGu2Ue0U?si=ykc_G5-_vF3P4
 
 At my funeral, I would like The Beatles' ["The End"](https://youtu.be/12R4FzIhdoQ?si=-IbFA5JMdNolsXMx) to be played. Although it closes *Abbey Road*, the last album the band recorded together, its bright guitar sounds and uplifting orchestration feel less like a gloomy farewell and more like the promise of a hopeful future. Rather than sounding like a moral lesson, the line "And in the end, the love you take is equal to the love you make" comes across as a blessing: that, in the end, you will be loved as much as you have loved. Though my own life will come to an end here, I want this song to convey my hope that everyone who remembers me will live happily and carry that warmth forward.
 
+## My Questions
+
+1. Q1: When the solo cello's dark melody collides with the dreamy orchestral sonorities in *Don Quixote*, do listeners hear this clash as a symptom of illness or as part of a heroic adventure? `Week 6`
+
+2. Q2: Does this dual portrayal, which beautifies the fantastical world while emphasizing detachment from reality, simultaneously aestheticize illness and reinforce stigma, much like the way autism is portrayed through a savant-genius image in [*Keys to the Heart*](./cho-dawit.md), which both romanticizes autism and reinforces prejudice? `Week 2`
+
+3. Q3: When we consume an "eccentric inner world" as musical sublimity, where does the actual life of the person behind it stand? `Week 15`
+
+**Why these questions matter:** They move the discussion of the tone poem beyond the familiar label of "genius fantasy" and toward the ethics of listening, where aestheticization and exclusion operate simultaneously.
+
 # 돈키호테
 
 <img src="./hong-gwangpyo.png" alt="돈키호테가 황량한 들판에서 풍차를 거인으로 착각하고 맞서려는 모습과, 현실을 바라보는 산초 판사의 모습이 대비된다. 환상과 현실 사이의 간극을 시각적으로 표현한 이미지이다.
@@ -29,3 +39,12 @@ At my funeral, I would like The Beatles' ["The End"](https://youtu.be/12R4FzIhdo
 
 내 장례식에서는 비틀즈의 [〈The End〉](https://youtu.be/12R4FzIhdoQ?si=-IbFA5JMdNolsXMx)가 연주되었으면 한다. 비틀즈의 마지막 녹음 앨범 《애비 로드》를 닫는 곡이지만, 어둡고 침울하기보다는 경쾌한 기타와 웅장하게 열리는 오케스트라가 끝이 아닌 희망찬 미래를 그리는 듯한 인상을 준다. "And in the end, the love you take is equal to the love you make"라는 가사는 교훈보다는 '결국, 당신이 사랑해준 만큼 당신은 사랑받을 것이다'라는 축복의 메시지처럼 들린다. 내 삶은 여기서 멈추지만, 나의 기억을 간직한 모두가 행복한 삶을 살아가며 그 온기를 이어가기를 바라는 마음을 이 곡에 담아 전하고 싶다.
 
+## 나의 질문
+
+1. Q1: 《돈키호테》에서 첼로 독주의 어두운 선율과 몽환적 오케스트라가 부딪칠 때, 청자는 그 충돌을 병의 증상으로 듣는가 아니면 영웅적 모험의 서사로 듣는가? `Week 6`
+
+2. Q2: 환상적 세계를 아름답게 그리면서도 현실과의 단절을 강조하는 이 양면성은, [《그것만이 내 세상》](./cho-dawit.md)에서 자폐를 서번트·천재 이미지로 다루는 방식이 미화와 편견 강화를 동시에 낳는 것처럼, 질병의 미화와 낙인 강화를 함께 작동시키지 않는가? `Week 2`
+
+3. Q3: 우리가 '기이한 내면'을 음악적 숭고함으로 소비할 때, 정작 그 사람의 삶은 어디에 놓이는가? `Week 15`
+
+이 질문이 중요한 이유: 교향시를 '천재의 몽상'이라는 익숙한 라벨 대신, 미화와 배제가 동시에 작동하는 청취 윤리의 문제로 끌어올린다.

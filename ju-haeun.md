@@ -22,6 +22,14 @@ The closing theme, "[Green](https://youtu.be/uKaTJVKablE?si=eOfGv6ToDAVukexk)"  
 
 At my funeral, I would like Leellamarz's ["Trip"](https://youtu.be/5C-UzW1FLiA?si=wrM-DSdT6rbqBepa) to be played. The song is about leaving for a trip to catch one's breath and promising to come back. I chose it because I want my death to feel less like an ending and more like a trip longer than any I have taken before. I hope it reaches my family and friends who would miss me, so that the sadness in the room can be softened by the idea of someone simply setting out on a long journey.
 
+## My Questions
+
+1. Q1: Why does the final silence Ruben faces sound like a musical scene? Can the muffled hum and metallic distortion that precede it also be heard as music? `Week 8`
+2. Q2: If we read the process of wearing and removing the cochlear implant as a restitution narrative, is the final silence a failure of restitution, or a quest that goes beyond it? `Week 13`
+3. Q3: The silence offered to hearing audiences in Ruben's story and the frenzied playing in [*Shine*](./jung-ahyoung.md) both risk becoming a spectacle. Am I listening beside the person whose experience it is, or merely watching it? `Week 15`
+
+Why these questions matter: Holding on to them, I can hear the silence without fixing it as a single meaning, either deprivation or enlightenment, and remember that Ruben's experience is not the experience of all Deaf and hard-of-hearing people.
+
 # 사운드 오브 메탈
 
 <img src="./ju-haeun.png" alt="왼쪽의 심벌즈에서 뿜어져 나온 날카롭고 차가운 금속성 파동이 중앙의 펼쳐진 두 손을 거치며, 오른쪽의 부드럽고 고요한 초록빛과 금빛 물결로 변해 퍼져 나간다." style="width:25%;" />
@@ -35,3 +43,11 @@ At my funeral, I would like Leellamarz's ["Trip"](https://youtu.be/5C-UzW1FLiA?s
 ## 나의 장례식 음악
 
 내 장례식에서는 릴러말즈의 [〈Trip〉](https://youtu.be/5C-UzW1FLiA?si=wrM-DSdT6rbqBepa)이 연주되었으면 한다. 이 곡은 숨 좀 쉬려고 여행을 떠났다가 다시 돌아오겠다고 말하는 노래다. 나는 내 죽음이 끝이라기보다 지금까지 가본 어떤 여행보다 긴 여행처럼 느껴지길 바라서 이 곡을 골랐다. 나를 그리워할 가족과 친구들에게 이 노래가 닿아서, 그 자리의 슬픔이 누군가 긴 여행을 떠났을 뿐이라는 생각으로 조금이라도 누그러졌으면 한다.
+
+## 나의 질문
+
+1. Q1: 루벤이 마주하는 마지막 침묵은 왜 하나의 음악적 장면처럼 들릴까? 그에 앞선 웅웅거림과 금속성 왜곡음도 음악으로 들을 수 있을까? `Week 8`
+2. Q2: 인공와우를 착용하고 벗는 과정을 복원 서사로 읽는다면, 마지막 침묵은 복원의 실패일까, 복원을 넘어선 탐구 서사일까? `Week 13`
+3. Q3: 청인 관객에게 건네지는 루벤의 침묵과, 비장애 관객에게 건네지는 [《샤인》](./jung-ahyoung.md)의 광기어린 연주는 모두 '구경거리'가 될 위험이 있다. 이 소리를 듣는 나는 당사자 곁에서 듣는가, 구경하는가? `Week 15`
+
+이 질문이 중요한 이유: 이 질문들을 붙들면 침묵을 '결핍'이나 '깨달음'이라는 하나의 의미로 고정하지 않고, 루벤의 경험이 모든 농인·난청인의 경험이 아니라는 점을 기억하며 들을 수 있다.

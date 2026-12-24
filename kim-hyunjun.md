@@ -1,12 +1,11 @@
 ---
-title: "The King's Speech"
-year: 2010
-genre: Film
-director: Tom Hooper
-music: "Symphony No. 7 in A major, Op. 92, II. Allegretto"
-composer: "Ludwig van Beethoven (1770–1827)"
-disability: Stuttering
-icd: "6A01.1"
+Title: "The King's Speech"
+Year: 2010
+Genre: Film
+Music: "Symphony No. 7 in A major, Op. 92, II. Allegretto"
+Composer: "Ludwig van Beethoven (1770–1827)"
+Disease: Stuttering
+ICD: "6A01.1"
 ---
 
 # 킹스 스피치
@@ -21,9 +20,19 @@ icd: "6A01.1"
 
 ## 나의 장례식 음악
 
-내 장례식에서는 콜드플레이(Coldplay)의 [Fix You] 가 연주되었으면 한다. 이 곡은 잔잔한 건반 연주로 시작해 기타와 드럼이 더해지며 점차 고조되는 음악으로, 슬픔 속에서도 누군가에게 위로를 건네는 듯한 느낌을 준다. 나는 장례식이 단순히 나의 부재를 슬퍼하는 자리가 아니라 함께했던 시간을 따뜻하게 돌아보는 시간이 되었으면 한다. 특히 가족과 친구들이 이 음악을 들으며 슬픔에만 머무르기보다 서로에게 위로를 건네고 좋은 기억을 떠올릴 수 있기를 바란다.
+내 장례식에서는 콜드플레이(Coldplay)의 [Fix You](https://www.youtube.com/watch?v=k4V3Mo61fJM)가 연주되었으면 한다. 이 곡은 잔잔한 건반 연주로 시작해 기타와 드럼이 더해지며 점차 고조되는 음악으로, 슬픔 속에서도 누군가에게 위로를 건네는 듯한 느낌을 준다. 나는 장례식이 단순히 나의 부재를 슬퍼하는 자리가 아니라 함께했던 시간을 따뜻하게 돌아보는 시간이 되었으면 한다. 특히 가족과 친구들이 이 음악을 들으며 슬픔에만 머무르기보다 서로에게 위로를 건네고 좋은 기억을 떠올릴 수 있기를 바란다.
 
 [Fix You 듣기](https://www.youtube.com/watch?v=k4V3Mo61fJM)
+
+## 나의 질문
+
+Q1: 조지 6세가 연설 중 말을 멈춘 순간에도 이어지는 베토벤 교향곡 제7번 제2악장의 리듬은, 음악도 함께 멈췄을 경우와 비교할 때 관객에게 그의 침묵을 기다려 주는 소리로 들리는가, 아니면 말을 재촉하는 박자로 들리는가? (Week6)
+
+Q2: 조지 6세의 마지막 연설을 장애의 완전한 극복이 아닌 장애를 안고 살아가는 탐구 서사로 해석한다면, 같은 음악이 전달하는 의미는 어떻게 달라지는가? (Week 13)
+
+Q3: [《피아노의 전설》](./yang-hyunsoo.md)처럼 음악이 인물의 심리적 어려움을 전달하는 작품을 함께 살펴볼 때, 우리는 장애를 가진 사람의 목소리를 유창함이나 표현 능력이 아니라 그 안에 담긴 경험을 중심으로 들을 수 있는가? (Week 15)
+
+**이 질문이 중요한 이유**: 이 질문들은 음악을 단순히 장애 극복을 강조하는 장치로 바라보는 대신, 장애를 가진 인물의 불안과 노력을 이해하는 방법을 생각하게 한다. 또한 타인의 목소리를 평가하기보다 그 목소리에 담긴 경험에 귀 기울이는 태도의 중요성을 돌아보게 한다.
 
 # The King's Speech
 
@@ -37,6 +46,16 @@ George VI's illness narrative in The King's Speech initially shows some elements
 
 ## My Funeral Music
 
-I would like Coldplay's "Fix You" to be played at my funeral. The song begins with gentle keyboard sounds and gradually builds with guitars and drums, conveying a sense of comfort even in moments of sadness. I hope my funeral will be a time not only to mourn my absence but also to remember the meaningful moments we shared. In particular, I would like my family and friends to listen to this song and find comfort in one another while remembering the good times we spent together.
+I would like Coldplay's [Fix You](https://www.youtube.com/watch?v=k4V3Mo61fJM) to be played at my funeral. The song begins with gentle keyboard sounds and gradually builds with guitars and drums, conveying a sense of comfort even in moments of sadness. I hope my funeral will be a time not only to mourn my absence but also to remember the meaningful moments we shared. In particular, I would like my family and friends to listen to this song and find comfort in one another while remembering the good times we spent together.
 
 [Play "Fix You"](https://www.youtube.com/watch?v=k4V3Mo61fJM)
+
+## My Questions
+
+Q1: When George VI pauses during his speech, does the continuing rhythm of the second movement of Beethoven's Symphony No. 7 invite the audience to wait with him or urge him to speak, compared with how the pause might feel if the music stopped as well? (Week 6)
+
+Q2: If George VI's final speech is interpreted as a quest narrative rather than a story of completely overcoming his disability, how does the meaning of the music change? (Week 13)
+
+Q3: When considering films such as [The Legend of 1900](./yang-hyunsoo.md), where music conveys a character's psychological struggles, can we listen to the voices of people with disabilities by focusing on their experiences rather than their fluency or ability to express themselves? (Week 15)
+
+**Why these questions matter**: These questions encourage us to understand the anxiety and efforts of people with disabilities rather than viewing music simply as a tool for emphasizing the overcoming of disability. They also highlight the importance of listening to others' experiences instead of judging how they express themselves.

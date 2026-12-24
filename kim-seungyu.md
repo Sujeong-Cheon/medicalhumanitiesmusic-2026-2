@@ -18,6 +18,16 @@ In *Memento* (2001), directed by Christopher Nolan, main character named Leonard
 
 I hope ["Black Star"](https://www.youtube.com/watch?v=njDdeQvbA90) by Thornapple will be performed at my funeral. The song’s dreamy and bleak atmosphere is enhanced by synthesizers and vocals that spread like mist, creating a sense of being on the border between reality and unreality. Additionally, the song’s repetitive melody feels like a form of ritual or prayer. In particular, the final lyric, "no where now here" evokes the idealized world of utopia, which does not exist in reality. Therefore, in the sense that death can be seen not merely as disappearance but as a process of escaping reality and moving toward another world, I hope this song will be performed at my funeral.
 
+## My Questions
+
+Q1. After watching the film, if you listen to "Treefingers", are you the outside observer or a person trapped within Leonard's world?`Week 3`
+
+Q2. If the music is not used in the film, can it tell the audience the chaos narrative Frank presents?`Week 13`
+
+Q3. Does the fact that music itself expresses chaos mean the same thing as how I perceive music as chaotic? It might be helpful to read [the article about the film Me Before You](./kim-jaein.md) which interprets the protagonist’s confusion through music, and reflect on it together.`Week 6`
+
+Why these questions matter: By focusing on this question, we can distinguish the objective characteristics of music from the audience's subjective interpretation.
+
 
 # 메멘토
 
@@ -28,3 +38,13 @@ I hope ["Black Star"](https://www.youtube.com/watch?v=njDdeQvbA90) by Thornapple
 ## 나의 장례식 음악
 
 내 장례식에서는 쏜애플의 [「검은 별」](https://www.youtube.com/watch?v=njDdeQvbA90)이 연주되었으면 한다. 곡의 몽환적이고 스산한 분위기는 안개처럼 퍼지는 신시사이저와 보컬이 어우러져 현실과 비현실의 경계에 있는 듯한 느낌을 준다. 또한 곡의 반복적인 멜로디는 일종의 의식이나 기도처럼 느껴진다. 특히 마지막 가사 "어디도 없는 지금 여기"는 현실에서 존재하지 않는 이상적인 세계인 유토피아를 연상시킨다. 따라서 죽음을 단순한 소멸이 아니라 현실에서 벗어나 다른 세계로 향하는 과정으로 바라볼 수 있다는 부분에서 이 곡이 나의 장례식에서 연주되었으면 한다. 
+
+## 나의 질문
+
+Q1. 영화를 다 보고 「트리핑거스」를 듣는다면 관객은 바깥의 목격자일까 아니면 레너드의 세계 안에 놓인 사람일까?`Week 3`
+
+Q2. 영화에 직접 사용된 음악이 아니라면, 그 음악은 관객에게 또는 그 영화를 보지 않은 사람에게 프랭크가 말한 혼돈 서사를 들려줄 수 있는가?`Week 13`
+
+Q3. 음악 자체가 혼돈을 표현하는 것과 내가 음악을 혼돈스럽게 받아들이는 것은 같은 의미일까? 주인공의 혼돈을 음악으로 표현했다고 해석한 영화 [미 비포유](./kim-jaein.md)와 관련된 글을 읽고 같이 생각해보면 좋을 것 같다.`Week 6`
+
+이 질문이 중요한 이유: 이 질문을 붙들면 음악의 객관적 특성과 관객의 주관적 해석을 구분할 수 있게 된다. 

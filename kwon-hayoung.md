@@ -20,6 +20,14 @@ King George VI’s illness narrative in *The King’s Speech* begins under the g
 
 At my funeral, I would like Harry Styles’s [“Sign of the Times”](https://www.youtube.com/watch?v=qN4ooNx77u0&list=RDqN4ooNx77u0&start_radio=1) to be played. Opening with a quiet piano accompaniment before building into an expansive rock ballad, the song conveys both the weight of parting and a calm acceptance of life’s finitude. I chose this piece because its gentle refrain—“just stop your crying, it’s a sign of the times”—offers warmth rather than overwhelming sorrow at the end of a life. I hope to share this music with everyone who gathers to remember me, wishing them comfort to grieve gently and carry on with their days.
 
+## My Questions
+
+1. Q1: In the 1939 radio broadcast, when the steady low-string rhythm of Beethoven’s Allegretto holds the tense pauses between King George VI’s broken syllables, how does that sound shift the audience from merely hearing a stutter to listening attentively—and in everyday conversations without music, how can we learn to wait through those silences? `Week 8`
+2. Q2: Seen through Frank’s typology of illness narratives, even if a voice that keeps its halting breath moves toward a quest narrative, does the dramatic catharsis of a “successful speech” lead the audience to accept his struggle, or to consume it once again as a restitution narrative? `Week 13`
+3. Q3: When I encounter stories that challenge vocal or bodily “normality”—both here and in [*The Intouchables*](./kim-yunsang.md)—would I still listen to the end if the music disappeared and only labored breathing and silence remained, or is Beethoven’s music wrapping disability into a tolerable tale of overcoming rather than questioning those norms? `Week 2`
+
+Why these questions matter: Holding on to them keeps me from treating Beethoven’s music as mere background that smooths over a stutter, and pushes me to examine how my own standards of “normal” speech shape the way I listen to disabled voices in everyday life.
+
 # 킹스 스피치
 
 <img src="./kwon-hayoung.png" alt="어두운 녹음실 중앙에 연설문과 스탠드 마이크가 놓여 있고, 그 주변의 현악기와 악보대 사이로 오선지와 음표들이 흐르고 있다." width="600" height="800" />
@@ -31,3 +39,11 @@ At my funeral, I would like Harry Styles’s [“Sign of the Times”](https://w
 ## 나의 장례식 음악
 
 내 장례식에서는 해리 스타일스(Harry Styles)의 [「Sign of the Times」](https://www.youtube.com/watch?v=qN4ooNx77u0&list=RDqN4ooNx77u0&start_radio=1)가 연주되었으면 한다. 잔잔한 피아노 반주로 시작해 웅장한 록 발라드로 확장되는 이 곡은 이별의 무게와 함께 유한한 삶을 담담히 받아들이는 태도를 담아낸다. 삶의 끝자락에서 울음을 그치고 시대의 흐름을 받아들이자고 건네는 후렴구가 지나친 비탄 대신 따뜻한 위로를 전하기에 이 곡을 골랐다. 나를 기억하기 위해 모인 모든 이들에게 이 음악을 들려주며, 슬픔 속에서도 서로를 다독이고 각자의 일상을 계속 살아갈 힘을 얻기를 바란다.
+
+## 나의 질문
+
+1. Q1: 1939년 라디오 연설에서 베토벤 〈교향곡 제7번〉 2악장 알레그레토의 규칙적인 저음현 리듬이 조지 6세의 끊기는 발화 사이 공백을 붙잡을 때, 이 소리는 관객을 단순한 '듣기'에서 '청취'로 어떻게 이끌며, 음악이 없는 일상의 대화에서 우리는 그 공백을 어떻게 기다려 줄 수 있는가? `Week 8`
+2. Q2: 프랭크의 질환서사 유형으로 이 장면을 다시 들을 때, 끊긴 호흡을 드러낸 채 이어가는 발화가 탐구 서사로 넘어갔다 하더라도 ‘성공한 연설’이라는 결말이 주는 극적인 카타르시스 때문에 관객은 이를 결국 또 다른 형태의 복원 서사로 소비하게 되는 것은 아닌가? `Week 13`
+3. Q3: [《언터처블: 1%의 우정》](./kim-yunsang.md)에서처럼 장애를 바라보는 시선의 전환을 마주할 때, 만약 베토벤의 음악이 사라지고 더딘 숨소리와 적막만 남아도 나는 그 연설을 끝까지 들을 수 있을까, 아니면 그 음악이 오히려 말더듬을 견딜 만한 극복 서사로 감싸 안아 주고 있는 것일까? `Week 2`
+
+이 질문이 중요한 이유: 이 질문을 붙들면 베토벤의 음악을 말더듬을 덮어 주는 감상적 배경음악으로 소비하지 않고, 내가 당연시해 온 ‘정상적’ 말하기의 기준이 일상에서 장애인의 목소리를 어떻게 듣고 재단하는지 되돌아보게 된다.

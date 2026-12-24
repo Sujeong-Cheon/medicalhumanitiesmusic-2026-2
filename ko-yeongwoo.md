@@ -20,6 +20,14 @@ Within Arthur Frank's typology of illness narratives, Nash's trajectory in *A Be
 
 At my funeral, I would like Gustav Mahler's ["Adagietto" from Symphony No. 5](https://www.youtube.com/watch?v=Les39aIKbzE) to be played. Scored solely for strings and harp, this slow movement unfolds with quiet tenderness, lingering between sorrow and serene acceptance without relying on dramatic outbursts. I chose this piece because I hope my farewell is remembered not through overwhelming grief, but as a gentle reflection on the beauty and warmth of having lived. I want to share this music with the friends and loved ones who gather to say goodbye, offering them a calm space to remember our shared moments in peace.
 
+## My Questions
+
+1. Q1: In *A Beautiful Mind*, how do the accelerating and overlapping piano motifs in "A Kaleidoscope of Mathematics" make John Nash's unspoken cognitive disarray audible when words fail him? `Week 6`
+2. Q2: Does the shift from frantic, layered piano figures to calmer harmonies signal a genuine quest narrative of living alongside schizophrenia, or does it merely aestheticize mental suffering for the audience? `Week 13`
+3. Q3: When music translates invisible neurological or speech differences—such as Nash's hallucinations or the stuttering portrayed in [a film about stuttering](./kwon-hayoung.md)—into sound, am I listening beside the person as a second-person witness, or merely observing their distress from a safe distance? `Week 15`
+
+Why these questions matter: Holding on to these questions prevents me from consuming film scores as mere dramatic illustrations of illness, and instead asks what ethical responsibility I bear as a listener to someone else's vulnerability.
+
 # 뷰티풀 마인드
 
 <img src="./ko-yeongwoo.jpg" alt="조용한 서재 안에서 빛과 그림자가 어우러진 만화경 속에 빛나는 수학 공식과 피아노 건반이 얽혀 있는 모습." style="width:25%;" />
@@ -31,3 +39,11 @@ At my funeral, I would like Gustav Mahler's ["Adagietto" from Symphony No. 5](ht
 ## 나의 장례식 음악
 
 내 장례식에서는 구스타프 말러의 [교향곡 5번 중 「아다지에토」](https://www.youtube.com/watch?v=Les39aIKbzE)가 연주되었으면 한다. 현악기와 하프만으로 이루어진 이 느린 악장은 격렬한 비탄 대신 고요한 다정함 속에서 슬픔과 평온한 수용 사이를 잔잔하게 오간다. 마지막 인사의 자리가 무거운 애도에 잠기기보다 살아온 시간의 온기와 아름다움을 차분히 회상하는 순간으로 기억되기를 바라기에 이 곡을 골랐다. 배웅을 위해 모여 준 소중한 사람들에게 이 선율을 들려주며, 함께했던 기억을 평화로운 마음으로 떠올릴 수 있는 고요한 위로를 건네고 싶다.
+
+## 나의 질문
+
+1. Q1: 《뷰티풀 마인드》에서 「수학의 만화경」 속 점점 빨라지고 겹쳐지는 피아노 음형은 언어로 정리되지 않는 존 내시의 내면적 혼돈을 어떻게 청각적 경험으로 바꾸어 놓는가? `Week 6`
+2. Q2: 후반부로 갈수록 차분하고 성찰적인 울림으로 변모하는 음악적 흐름은 조현병과 공존하는 진정한 탐구 서사를 보여 주는 것일까, 아니면 관객을 위해 정신적 고통을 아름답게 미화하는 것일까? `Week 13`
+3. Q3: 내시의 환각이나 [말더듬증을 다룬 영화](./kwon-hayoung.md) 속 발화의 어려움처럼 겉으로 보이지 않는 신경학적·언어적 차이를 음악이 소리로 번역할 때, 나는 타인의 곁에 서는 2인칭 증인으로 듣고 있는가, 아니면 안전한 거리에서 구경하고 있는가? `Week 15`
+
+이 질문이 중요한 이유: 이 질문들을 붙들면 영화 음악을 질병의 극적인 배경음으로 소비하는 데서 멈추지 않고, 타인의 취약함 앞에서 청취자인 내가 어떤 윤리적 자리에 서야 하는지 되묻게 된다.
