@@ -4,7 +4,7 @@ Year: 2001
 Genre: Film
 Music: A Kaleidoscope of Mathematics
 Composer: James Horner (1953-2015)
-Disease: schizophrenia
+Disease: Schizophrenia
 ICD: 6A20
 ---
 
