@@ -27,7 +27,7 @@ Q1. The triple meter of 《Beyond My Dreams》 repeats steadily, like a waltz. D
 
 Q2. If 《Beyond My Dreams》 portrays Woo's "own world," what kind of sound does it become once whales connect her to other people? Is it the sound of a closed imagination, or one that opens relationships? `Week 11`
 
-Q3. When I call Woo's world her "own world," am I listening beside her to the sounds that come from within it, or watching it from the outside? From what kind of "normal" am I looking at this character and [another character](./jung-jaehwan.md)? `Week 15`
+Q3.If we listen to Woo Young-woo's sounds and our own not by dividing them into separate worlds, but within a single shared world, am I currently listening beside her, or merely watching from the outside? From what kind of "normal" am I looking at this character and [another character](./jung-jaehwan.md)? `Week 15`
 
 Why these questions matter: Whether the triple meter of 《Beyond My Dreams》 is a guide that helps Woo Young-woo or a norm that trains the listener cannot be settled by the music alone. It is decided by where the listener stands, so before speaking about Woo's world, I have to ask about my own place.
 
@@ -50,6 +50,6 @@ Q1. 《상상》의 3박자는 왈츠처럼 일정하게 반복되며 흘러간�
 
 Q2. 《상상》이 우영우의 '자기만의 세계'를 그린다면, 고래 이야기로 사람들과 이어지는 순간 이 음악은 어떤 소리가 될까? 닫힌 상상의 소리일까, 관계를 여는 소리일까? `Week 11`
 
-Q3. 우영우의 세계를 '자기만의 세계'라고 부를 때, 나는 그 세계 안에서 들려오는 소리를 그의 곁에서 듣고 있는가, 아니면 바깥에서 구경하고 있는가? 나는 어떤 '정상'에 서서 이 인물과 [또 다른 인물](./jung-jaehwan.md)을 바라보고 있는가? `Week 15`
+Q3. 우영우의 소리와 나의 소리를 서로 다른 세계로 나누지 않고 하나의 세계 안에서 듣는다면, 나는 지금 그 소리를 그의 곁에서 듣고 있는가, 아니면 바깥에서 구경하고 있는가? 나는 어떤 '정상'에 서서 이 인물과 [또 다른 인물](./jung-jaehwan.md)을 바라보고 있는가? `Week 15`
 
 이 질문이 중요한 이유: 《상상》의 3박자가 우영우를 돕는 길잡이인지 듣는 이를 길들이는 규범인지는 음악만으로 정해지지 않는다. 결국 그 소리를 어디에 서서 듣는 사람이 정하기 때문에, 우영우의 세계를 말하기 전에 나의 자리부터 물어야 한다.

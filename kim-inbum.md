@@ -25,7 +25,7 @@ I would like Maroon 5’s [「Memories」](https://youtu.be/SlPhMPnQ58k?si=kxXZP
 
 1. Q1: When Allie continues playing Chopin’s Prelude No. 4 without looking at the sheet music, how does her performance shape my understanding of her feelings and identity as her memories fade? `Week 3`
 2. Q2: If I revisit this scene through Frank’s restitution narrative, how does the hope that Allie will regain her memories shape the way I listen to her playing, and what aspects of her present experience might that hope lead me to overlook? `Week 13`
-3. Q3: After listening to the performances in *The Notebook* and [*Iolanta*](./kong-jisoo.md), how can I listen to someone living with illness in everyday life without letting my hopes for recovery or triumph overshadow their present experience? `Week 15`
+3. Q3: After listening to the performances in *The Notebook* and [*Iolanta*](./kong-jisoo.md), how can I listen to someone living with illness in everyday life without letting my hopes for recovery or triumph overshadow their present experience—in other words, how can I listen with their well-being in mind, rather than to ease my own discomfort at witnessing their suffering? `Week 15`
 
 Why these questions matter: These questions make me reflect on when my interpretation of music might diverge from the patient’s experience.
 
@@ -46,6 +46,6 @@ Why these questions matter: These questions make me reflect on when my interpret
 
 1. Q1: 앨리가 악보를 보지 않고 쇼팽의 전주곡 4번을 이어 연주할 때, 나는 그 연주를 통해 기억을 잃어 가는 앨리의 감정과 정체성을 어떻게 이해하게 되는가? `Week 3`
 2. Q2: 프랭크의 복원 서사를 바탕으로 이 장면을 다시 볼 때, 기억이 돌아오기를 바라는 기대는 앨리의 연주를 듣는 나의 태도를 어떻게 바꾸며, 그 기대 때문에 놓칠 수 있는 앨리의 현재 경험은 무엇인가? `Week 13`
-3. Q3: 《노트북》과 [《이올란타》](./kong-jisoo.md) 속 연주를 들은 나는, 현실에서 누군가의 고통을 마주할 때 회복과 극복을 바라는 나의 기대가 그 사람의 현재 경험을 가리지 않도록 어떻게 귀 기울일 수 있을까? `Week 15`
+3. Q3: 《노트북》과 [《이올란타》](./kong-jisoo.md) 속 연주를 들은 나는, 현실에서 누군가의 고통을 마주할 때 회복과 극복을 바라는 나의 기대가 그 사람의 현재 경험을 가리지 않도록, 즉 그 고통을 바라보는 나 자신의 불편함을 해소하기 위해서가 아닌 정말 그 사람을 위하도록 하고자 한다면 어떻게 귀 기울일 수 있을까? `Week 15`
 
 이 질문이 중요한 이유: 음악에 대한 나의 해석이 환자의 경험과 언제 어긋날 수 있는지 돌아보게 하기 때문이다. 

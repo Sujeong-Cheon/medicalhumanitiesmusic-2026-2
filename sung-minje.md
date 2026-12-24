@@ -24,9 +24,9 @@ I would like The Beatles’ [《In My Life》 (1965)](https://www.youtube.com/wa
 
 2. Q2: How does musical communication through touch transform Ruby's family narrative from a chaos narrative into a quest narrative? `Week 13`
 
-3. Q3: Considering the musical experiences through touch portrayed in CODA and [Sound of Metal](./jen-haeyong.md), am I interpreting others' musical experiences solely through my own auditory experiences? How should I and our society change the way we listen in order to understand the musical experiences of people who perceive the world through different senses? `Week 15`
+3. Q3: Considering the experience of music through touch portrayed in *CODA* and [*Sound of Metal*](./jen-haeyong.md), am I interpreting others’ musical experiences solely through my own auditory experiences? If I experience music through touch or sight myself, can I say that I understand how deaf people experience music? How should I approach their musical experiences while acknowledging the limits of my own understanding? `Week 15`
 
-Why these questions matter: These questions encourage us to view music not merely as an auditory art form but as a means of communicating with and understanding others through various senses. Furthermore, they encourage us to reconsider the tendency to interpret the experiences of people with disabilities solely through our own experiences or from the perspective of non-disabled people.
+Why these questions matter: These questions encourage us to view music as a means of communicating with and understanding others through various senses. They also make us consider how trying to experience music in new ways to understand others may lead us to project our own experiences onto them. They encourage us to recognize differences and listen to people’s own accounts of their experiences without assuming that we fully understand them.
 
 # 코다
 
@@ -44,6 +44,6 @@ Why these questions matter: These questions encourage us to view music not merel
 
 2. Q2: 촉각을 통한 음악적 소통은 루비 가족의 서사를 혼돈 서사에서 탐구 서사로 어떻게 변화시키는가? `Week 13`
 
-3. Q3: 《코다》와 [《사운드 오브 메탈》](./jen-haeyong.md)에서 나타나는 촉각을 통한 음악 경험을 고려할 때, 나는 타인의 음악적 경험을 나의 청각적 경험만으로 해석하고 있지는 않은가? 서로 다른 감각을 가진 사람들의 음악적 경험을 이해하기 위해 나와 우리 사회는 어떻게 듣는 태도를 변화시켜야 하는가? `Week 15`
+3. Q3: 《코다》와 [《사운드 오브 메탈》](./jen-haeyong.md)에서 나타나는 촉각을 통한 음악 경험을 고려할 때, 나는 타인의 음악적 경험을 나의 청각적 경험만으로 해석하고 있지는 않은가? 또한 내가 직접 촉각이나 시각을 통해 음악을 감상해 본다면 청각장애인의 음악적 경험을 이해했다고 말할 수 있을까? 타인의 경험을 온전히 이해하기 어렵다는 한계를 인정하면서도 그들의 음악적 경험에 다가가기 위해 나는 어떠한 태도를 가져야 하는가? `Week 15`
 
-이 질문이 중요한 이유: 이 질문들은 음악을 단순히 청각을 통해 감상하는 예술이 아니라 다양한 감각을 통해 다른 사람과 소통하고 이해하는 수단으로 바라보게 한다. 또한 장애인의 경험을 자신의 경험이나 비장애인의 관점만으로 해석하는 태도를 돌아보게 한다.
+이 질문이 중요한 이유: 이 질문들은 음악을 다양한 감각을 통해 다른 사람과 소통하고 이해하는 수단으로 바라보게 한다. 또한 타인의 음악적 경험을 이해하기 위해 직접 새로운 방식으로 음악을 감상하는 것이 오히려 자신의 경험을 타인에게 투영하는 결과로 이어질 수도 있다는 점을 생각하게 한다. 이를 통해 타인의 경험을 완전히 이해했다고 단정하기보다 그 차이를 인정하고 당사자의 이야기에 귀 기울이는 태도의 중요성을 돌아보게 한다.

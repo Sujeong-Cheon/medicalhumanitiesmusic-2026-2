@@ -23,7 +23,7 @@ I would like the second movement, “Romance: Larghetto,” of Frédéric Chopin
 ## My Questions
 
 1. Q1: When Jin-tae plays the rondo at Ga-yul's home, do we hear his joy and absorption in playing, or our own amazement at confirming a "genius"? `Week 3`
-2. Q2: When his performance earns applause, is it a sound that moves beyond the norm of the "normal," or is it accepted because it best meets another standard of normality, a flawless performance? `Week 2`
+2. Q2: When his performance earns applause, is it a sound that moves beyond the norm of the "normal," or is it accepted because it best meets another standard of normality, a flawless performance? If he had stopped partway, or happily and clumsily repeated only a passage he loves, could the audience still have listened to him? `Week 2`
 3. Q3: I listen closely to playing on a stage, like the competition scene discussed in [another entry on the same film](./kim-kyuhak.md); am I ready to listen just as closely, and beside them, to the speech, repetitions and sounds of autistic people who have no special talent? `Week 15`
 
 Why these questions matter: Holding on to them, I hear Jin-tae's playing not as proof of talent but as something a person offers, and I begin to listen to the sounds beyond the stage.
@@ -43,7 +43,7 @@ Why these questions matter: Holding on to them, I hear Jin-tae's playing not as 
 ## 나의 질문
 
 1. Q1: 가율의 집에서 진태가 론도를 칠 때, 관객이 듣는 것은 연주에 몰입한 진태의 즐거움일까, 아니면 '천재'를 확인하는 놀라움일까? `Week 3`
-2. Q2: 진태의 연주가 박수를 받는 순간, 그것은 '정상'의 규범을 넘어서는 소리일까, 아니면 완벽한 연주라는 또 다른 정상의 기준을 가장 잘 채워서 인정받는 것일까? `Week 2`
+2. Q2: 진태의 연주가 박수를 받는 순간, 그것은 '정상'의 규범을 넘어서는 소리일까, 아니면 완벽한 연주라는 또 다른 정상의 기준을 가장 잘 채워서 인정받는 것일까? 만약 진태가 연주 도중에 멈추거나 좋아하는 구절만 서툴게 되풀이하며 즐거워했다면, 관객은 여전히 그에게 귀를 기울일 수 있었을까? `Week 2`
 3. Q3: [같은 영화를 다룬 다른 항목](./kim-kyuhak.md)의 콩쿠르 장면처럼 무대 위 연주에는 귀를 기울이는 나는, 재능이 없는 자폐인의 말과 반복과 소리도 그 곁에서 들을 준비가 되어 있을까? `Week 15`
 
 이 질문이 중요한 이유: 이 질문을 붙들면 진태의 연주를 재능의 증거가 아니라 한 사람이 건넨 표현으로 듣게 되고, 무대 밖의 소리에도 귀를 기울이게 된다.

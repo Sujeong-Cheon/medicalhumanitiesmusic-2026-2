@@ -3,7 +3,7 @@ Title: Five Feet Apart
 Year: 2019
 Genre: Film
 Music: Don't Give Up on Me
-Composer: Andy Grammer (1983-Present)
+Composer: Andy Grammer (1983-)
 Disease: Cystic Fibrosis
 ICD: CA25
 ---
@@ -14,7 +14,7 @@ In *Five Feet Apart* (2019), Stella and Will, two teenagers living with cystic f
 
 Stella's illness narrative begins as a "restitution" narrative focused on reclaiming a normal life through strict treatment, but shifts through "chaos" when she confronts the uncontrollability of her condition, ultimately evolving into a "quest" narrative that finds meaning within suffering. Early on, Stella obsessively manages her cystic fibrosis regimen in pursuit of medical recovery, yet her friend Poe's death and the harsh limits of the six-foot rule plunge her into profound loss and helplessness. This narrative shift becomes unmistakable in the final scene, where Stella, recovering from her lung transplant, gazes through the hospital window at the lights Will has left behind and accepts their parting. In this moment, the film's original score, swelling lyrically apart from the theme song, keeps their farewell from settling into mere tragedy, instead conveying Stella's inner growth and the enduring resonance of connection as she chooses to live on with agency despite her illness.
 
-<img src="./park-hyebin.png" alt="밝은 흰색 배경 위로, 서로를 향해 닿을 듯 뻗은 두 남녀의 애틋한 손이 있습니다. 그 사이에 피어난 허파 모양의 다채로운 꽃들이 보이며, 바닥에는 의료용 산소 마스크가 떨어져 있습니다." style="width:50%;" />
+<img src="./park-hyebin.png" alt="On a bright white background, two tender hands of a man and a woman reach out toward each other. In the meantime, colorful lung-shaped flowers are visible, and a medical oxygen mask lies on the ground." style="width:50%;" />
 
 ## My Funeral Music
 
@@ -22,9 +22,9 @@ At my funeral, I would like Simon & Garfunkel's ["Bridge Over Troubled Water"](h
 
 ## My Questions
 
-1. Q1: The scene in which Stella walks with Will while reducing the six-foot distancing rule to five feet is portrayed as an act of autonomous resistance against the illness. When taking a fatal risk of infection is glorified as courage or love within a romance narrative, what distortions arise in how audiences view safety protocols for chronic illnesses? 'Week 2'
-2. Q2: From the perspective of the aesthetics of suffering, which consumes illness and loss as material for aesthetic emotion, how does this portrayal erase or distort the strict safety protocols that people with chronic illnesses must follow every day in the audience's perception? 'Week 6'
-3. Q3: When our society demands a complete cure or a return to a normal daily life as the natural goal and best possible ending for illness and disability, in what ways is the present of [those living with bodies that can never be restored being devalued](./you-minseo.md)? 'Week 13'
+1. Q1: The scene in which Stella walks with Will while reducing the six-foot distancing rule to five feet is portrayed as an act of autonomous resistance against the illness. When taking a fatal risk of infection is glorified as courage or love within a romance narrative, what distortions arise in how audiences view safety protocols for chronic illnesses? When narratives emphasizing an individual's effort and love to overcome illness are repeated, how does the audience come to perceive the responsibility of society and the medical environment to ensure the patient's safety, and in what way can that responsibility be shifted onto individual courage and sacrifice? `Week 2`
+2. Q2: From the perspective of the aesthetics of suffering, which consumes illness and loss as material for aesthetic emotion, how does this portrayal erase or distort the strict safety protocols that people with chronic illnesses must follow every day in the audience's perception? `Week 6`
+3. Q3: When our society demands a complete cure or a return to a normal daily life as the natural goal and best possible ending for illness and disability, in what ways is the present of [those living with bodies that can never be restored being devalued](./you-minseo.md)? `Week 13`
 
 Why these questions matter: These questions are important because they move beyond a perspective that consumes illness solely as something to be cured or overcome, prompting reflection on what attitude I and our society should take toward the suffering of those living with ill bodies.
 
@@ -34,14 +34,16 @@ Why these questions matter: These questions are important because they move beyo
 
 주인공 스텔라의 질환서사는 철저한 치료로 정상적인 삶을 되찾으려는 '복원' 서사에서 출발하지만, 병의 통제 불가능성에 부딪히는 '혼돈'을 거쳐 고통 속에서 삶의 의미를 재발견하는 '탐구' 서사로 나아간다. 초반에 스텔라는 낭포성 섬유증 치료 일정을 강박적으로 관리하며 의학적 회복에 매달리지만, 친구 포의 죽음을 겪고 6피트 규칙의 한계를 절감하면서 깊은 상실과 무력감에 빠진다. 이러한 서사적 전환은 스텔라가 폐 이식 수술을 받은 뒤 병실 창밖에서 윌이 남긴 불빛을 바라보며 이별을 받아들이는 마지막 장면에서 뚜렷하게 드러난다. 이 장면에서 앞선 주제가와는 별개로 흐르며 서정적으로 고조되는 영화의 오리지널 스코어는 이별의 슬픔을 단순한 비극에 머물게 하지 않고, 스텔라가 질병을 안고도 주체적으로 살아가기로 결심하는 내면의 성장과 연대의 울림을 깊이 있게 전달한다.
 
+<img src="./park-hyebin.png" alt="밝은 흰색 배경 위로, 서로를 향해 닿을 듯 뻗은 두 남녀의 애틋한 손이 있습니다. 그 사이에 피어난 허파 모양의 다채로운 꽃들이 보이며, 바닥에는 의료용 산소 마스크가 떨어져 있습니다." style="width:50%;" />
+
 ## 나의 장례식 음악
 
 내 장례식에서는 Simon & Garfunkel의 ['Bridge Over Troubled Water'](https://youtu.be/4G-YQA_bsOU?si=yipl5HevBbSoNBKP)가 연주되었으면 한다. 이 곡은 1970년에 발표된 Simon & Garfunkel의 대표곡으로, 힘든 시간을 보내는 이에게 기꺼이 다리가 되어주겠다는 깊은 위로의 메시지를 담고 있다. 처음에 잔잔한 피아노 선율로 시작하고, 아트 가펑클의 호소력 짙은 보컬과 웅장한 오케스트라 사운드로 고조되는 구성이다. 이 곡으로 내가 살면서 맞닥뜨린 힘들었던 순간들을 떠나보내고 벅찬 오케스트라와 함께 삶을 아름답게 마무리하고 싶다. 배우자와 자녀, 나의 남아있는 친구들이 듣고 위로받기를 바란다.
 
 ## 나의 질문
 
-1. Q1: 스텔라가 낭포성 섬유증 환자의 생명과 직결된 6피트 거리 두기 수칙을 5피트로 줄이며 윌과 함께 걷는 장면은 질병에 맞서는 주체적인 저항으로 그려진다. 치명적인 감염 위험을 감수하는 행위가 로맨스 서사 속에서 용기나 사랑으로 미화될 때, 관객이 만성 질환의 안전 수칙을 바라보는 시선에는 어떤 왜곡이 생길까? 'Week 2'
-2. Q2: 질병과 상실을 심미적 감동의 재료로 소비하는 고통의 미학의 관점에서 볼 때, 이러한 연출은 만성 질환자가 매일 지켜야 하는 엄격한 안전 수칙을 관객의 인식 속에서 어떻게 지우거나 변질시킬까? 'Week 6'
-3. Q3: 우리 사회가 질병과 장애를 향해 완치, 또는 정상적인 일상으로의 복귀를 당연한 목표이자 최선의 결말로 요구할 때, 끝내 [복원될 수 없는 몸을 안고 살아가는 사람들](./you-minseo.md)의 현재는 어떤 방식으로 평가절하되고 있을까? 'Week 13'
+1. Q1: 스텔라가 낭포성 섬유증 환자의 생명과 직결된 6피트 거리 두기 수칙을 5피트로 줄이며 윌과 함께 걷는 장면은 질병에 맞서는 주체적인 저항으로 그려진다. 치명적인 감염 위험을 감수하는 행위가 로맨스 서사 속에서 용기나 사랑으로 미화될 때, 관객이 만성 질환의 안전 수칙을 바라보는 시선에는 어떤 왜곡이 생길까? 질병을 극복하기 위한 개인의 노력과 사랑을 강조하는 서사가 반복될 때, 관객은 환자의 안전을 보장해야 할 사회와 의료 환경의 책임을 어떻게 인식하게 되며 그 책임은 어떤 방식으로 개인의 용기와 희생에 떠넘겨질 수 있을까? `Week 2`
+2. Q2: 질병과 상실을 심미적 감동의 재료로 소비하는 고통의 미학의 관점에서 볼 때, 이러한 연출은 만성 질환자가 매일 지켜야 하는 엄격한 안전 수칙을 관객의 인식 속에서 어떻게 지우거나 변질시킬까? `Week 6`
+3. Q3: 우리 사회가 질병과 장애를 향해 완치, 또는 정상적인 일상으로의 복귀를 당연한 목표이자 최선의 결말로 요구할 때, 끝내 [복원될 수 없는 몸을 안고 살아가는 사람들](./you-minseo.md)의 현재는 어떤 방식으로 평가절하되고 있을까? `Week 13`
 
 이 질문이 중요한 이유: 이 질문은 질병을 완치나 극복의 대상으로만 소비하는 관점에서 벗어나, 아픈 몸을 안고 살아가는 사람들의 고통을 나와 우리 사회가 어떤 태도로 대해야 하는지 성찰하게 만들기 때문에 중요하다.

@@ -31,8 +31,8 @@ At my funeral, I would like Louis Armstrong’s [“What a Wonderful World”](h
 ## My Questions
 
 1. Q1: When Driss puts on “Boogie Wonderland” after the classical performance, how does his dancing challenge the unspoken rule that guests at a formal party should sit quietly and listen? `Week 2`
-2. Q2: When I see Philippe smile at Driss’s dancing and read it as a moment of quest in Arthur Frank’s sense, whose idea of meaningful participation am I relying on, Philippe’s or my own? `Week 13`
-3. Q3: In [Nayoung Kwon’s entry on *CODA*](./kwon-nayoung.md), Frank asks his daughter to sing for him and feels her voice through his hand. When I choose music for a group, how can I give others a say in both what we listen to and how we share it? `Week 15`
+2. Q2: If Philippe had watched Driss dance without smiling, would I still have seen him as taking part in the party? When I read this moment through Arthur Frank’s concept of a quest narrative, why do I look for a visible sign that it means something to Philippe? `Week 13`
+3. Q3: In [Nayoung Kwon’s entry on *CODA*](./kwon-nayoung.md), Ruby’s father, Frank, asks her to sing for him and feels her voice through his hand. When I choose music for a group, how can I give others a say in both what we listen to and how we share it? `Week 15`
 
 **Why these questions matter:** I was quick to question the expectation that everyone should dance, yet I still looked for a smile as proof of Philippe’s enjoyment. I want to pay closer attention to who gets to choose the music and whose responses I take for granted.
 
@@ -59,7 +59,7 @@ At my funeral, I would like Louis Armstrong’s [“What a Wonderful World”](h
 ## 나의 질문
 
 1. Q1: 클래식 연주가 끝나고 드리스가 「Boogie Wonderland」를 틀고 춤추기 시작할 때, 격식을 갖춘 파티에서는 점잖게 앉아 음악을 들어야 한다는 암묵적인 규범은 어떻게 흔들릴까? `Week 2`
-2. Q2: 드리스의 춤을 바라보며 미소 짓는 필리프의 모습을 아서 프랭크가 말한 탐구 서사의 한순간으로 읽을 때, 무엇이 의미 있는 참여인지 판단하는 기준은 필리프의 것일까, 아니면 내 것일까? `Week 13`
-3. Q3: [권나영의 《코다》 글](./kwon-nayoung.md)에서 프랭크는 딸에게 노래를 청하고 손으로 목소리의 진동을 느낀다. 내가 여럿이 함께 들을 음악을 고르는 자리에 있다면, 어떤 곡을 어떤 방식으로 함께 즐길지 정하는 데 다른 사람들의 뜻을 어떻게 담을 수 있을까? `Week 15`
+2. Q2: 필리프가 드리스의 춤을 보면서 미소 짓지 않았다면, 나는 그래도 그가 파티에 참여하고 있다고 보았을까? 이 장면을 아서 프랭크의 탐구 서사로 읽으면서 나는 왜 이 순간이 필리프에게 의미 있다는 증거를 눈에 보이는 반응에서 찾으려 할까? `Week 13`
+3. Q3: [권나영의 《코다》 글](./kwon-nayoung.md)에서 루비의 아버지 프랭크는 딸에게 노래를 청하고 손으로 목소리의 진동을 느낀다. 내가 여럿이 함께 들을 음악을 고르는 자리에 있다면, 어떤 곡을 어떤 방식으로 함께 즐길지 정하는 데 다른 사람들의 뜻을 어떻게 담을 수 있을까? `Week 15`
 
 **이 질문이 중요한 이유:** 나는 모두가 똑같이 춤춰야 한다는 기준에 의문을 던지면서도 필리프가 즐겁다는 증거로 미소를 찾았다. 이제는 함께 음악을 듣는 자리에서 누구에게 곡을 고를 기회가 주어지고, 나는 누구의 반응을 당연하게 받아들이는지도 돌아보고 싶다.

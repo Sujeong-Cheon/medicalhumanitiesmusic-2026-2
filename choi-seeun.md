@@ -24,11 +24,11 @@ At my funeral, I hope Yoon Mi-rae's ["Good Bye Sadness, Hello Happiness"](https:
 
 ## My Questions
 
-1. Q1: Why does *Sound of Metal* convey Ruben's suffering through the music "SOUND" that expresses sharp tinnitus and the distorted metallic noise of his cochlear implant before turning off all sound at the ending? And what meaning does that sudden silence hold for the audience? `Week 6`
-2. Q2: From the perspective of 'disability aesthetics' that refuses to treat a healthy body and hearing as the sole standard of beauty, how does Ruben's choice to turn off his cochlear implant and embrace silence open the absence of sound into a new sensory world felt through the body? `Week 11`
-3. Q3: When encountering those who live with their own senses and ways of being as in [*Extraordinary Attorney Woo*](./jang-kunmyung.md) rather than correcting their bodies to fit a proper standard like orthopedics attempting to straighten a crooked tree with braces, how can I move beyond my own gaze that views another's difference as a defect to be fixed? `Week 12`
+1. Q1: In *Sound of Metal*, when the music "SOUND" stops and silence continues after conveying pain through tinnitus and metallic noise, does the audience hear that stillness as Ruben's peace, or still feel it as isolation and pain? `Week 6`
+2. Q2: From the perspective of 'disability aesthetics' that refuses to treat a healthy body and hearing as the sole standard of beauty, where do we distinguish between when Ruben's decision to turn off his cochlear implant and choose silence opens the absence of sound into a new sensory world felt through the body, and when it simplifies the experience of deaf people into another form of aesthetics? `Week 11`
+3. Q3: Unlike the gaze of orthopedics that sought to straighten a crooked tree with braces, when I encounter those who live with their own senses and ways of being, as in [*Extraordinary Attorney Woo*](./jang-kunmyung.md), might even the understanding and consideration I offer actually be another form of correction that adjusts others to fit comfortably within my own standards? `Week 12`
 
-Why these questions matter: Following these questions allows me to move beyond viewing hearing loss and disability merely as defects to be medically corrected, enabling me to respect soundless silence and bodily sensation as a distinct world and identity.
+Why these questions matter: Following these questions keeps me from hastily reading silence only as peace or a new sensory experience, guiding me to also examine the lingering isolation within it and the risk of simplifying deaf people's experiences into aesthetics. They also prompt me to reflect on whether even the understanding and consideration I offer carry a gaze that tries to fit others into my own standards, helping me think about how to encounter different sensory worlds as they are.
 
 # 사운드 오브 메탈
 
@@ -46,8 +46,8 @@ Why these questions matter: Following these questions allows me to move beyond v
 
 ## 나의 질문
 
-1. Q1: 《사운드 오브 메탈》에서 날카로운 이명과 인공 와우의 일그러진 금속음을 표현한 "SOUND" 음악을 통해 루벤의 고통을 들려주다가, 왜 결말에 이르러 모든 소리를 끄는가? 그리고 그 갑작스러운 침묵은 관객에게 어떤 의미로 다가오는가? `Week 6`
-2. Q2: 건강한 신체와 청력만을 아름다움의 기준으로 삼지 않는 '장애미학'의 관점에서, 인공 와우를 끄고 침묵을 택한 루벤의 선택은 소리가 사라진 자리를 어떻게 몸으로 느끼는 새로운 감각의 세계로 여는가? `Week 11`
-3. Q3: 굽은 나무를 기구로 펴려던 정형외과학처럼 올바른 기준에 몸을 교정하는 대신 [《이상한 변호사 우영우》](./jang-kunmyung.md)에서처럼 자신만의 감각과 방식으로 살아가는 존재를 마주할 때, 나는 타인의 다름을 고쳐야 할 결함으로 보던 내 안의 시선을 어떻게 넘어설 수 있는가? `Week 12`
+1. Q1: 《사운드 오브 메탈》에서 이명과 금속음으로 고통을 들려주던 "SOUND"가 멈추고 그대로 침묵이 이어질 때, 관객은 그 정적을 루벤의 평온함으로 받아들일까, 아니면 여전히 고립과 고통으로 느낄까? `Week 6`
+2. Q2: 건강한 신체와 청력만을 아름다움의 기준으로 삼지 않는 '장애미학'의 관점에서, 인공 와우를 끄고 침묵을 택한 루벤의 선택이 소리가 사라진 자리를 몸으로 느끼는 새로운 감각의 세계로 여는 것과 청각장애 당사자의 경험을 다른 방식의 미학으로 단순화하는 것은 어디서 구분될까? `Week 11`
+3. Q3: 굽은 나무를 기구로 펴려던 정형외과학의 시선과 달리 [《이상한 변호사 우영우》](./jang-kunmyung.md)에서처럼 자신만의 감각과 방식으로 살아가는 존재를 마주할 때, 내가 건네는 이해나 배려조차 사실은 상대를 내 기준에 편하게 맞추려는 또 다른 교정은 아닐까? `Week 12`
 
-이 질문이 중요한 이유: 이 질문들을 따라가다 보면 청력 상실과 장애를 의학적으로 교정해야 할 결함으로만 보던 시선에서 벗어나, 소리가 사라진 침묵과 몸의 감각을 하나의 고유한 세계이자 정체성으로 존중할 수 있게 된다.
+이 질문이 중요한 이유: 이 질문들을 따라가다 보면 침묵을 평온함이나 새로운 감각으로만 섣불리 읽지 않고, 그 안에 남은 고립과 당사자의 경험을 미학으로 단순화할 위험까지 함께 살피게 된다. 또한 내가 건네는 이해와 배려조차 상대를 내 기준에 맞추려는 시선은 아닌지 돌아보며, 서로 다른 감각의 세계를 그대로 마주하는 태도를 고민할 수 있게 된다.

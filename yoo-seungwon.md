@@ -15,6 +15,8 @@ The Korean drama *Kill Me, Heal Me* tells the story of Cha Do-hyun, who struggle
 
 Cha Do-hyun's illness narrative in *Kill Me, Heal Me* gradually moves from restitution and chaos toward quest. At first, he attempts to regain his everyday life by controlling his alternate identities, but repeated memory gaps and confusion about his identity cause him to lose control over his life. In [Episode 14](https://youtu.be/pRuZWORmgM4?si=TNSPs_B4-LFnud2T), however, he recovers both his childhood memories and those of Shin Se-gi, realizing that Oh Ri-jin was the child who had been abused by his father. The intense rap and driving rhythm of *Auditory Hallucination* emphasize his psychological confusion and pain as he confronts his forgotten memories. In this scene, the music not only gives audible expression to chaos but also highlights the transition toward a quest narrative in which Cha Do-hyun begins to understand his past and the existence of his alternate identities.
 
+However, can the suffering conveyed through music be regarded as Cha Do-hyun’s experience itself? The confusion and pain expressed in “Auditory Hallucination” are grounded in his experience but are reconstructed through the interpretation of the music’s creators. Music can therefore help us approach the suffering that a character cannot put into words, but it cannot fully speak on his behalf. In this respect, we need to recognize the difference between empathizing with another person’s suffering through music and assuming that we have fully understood it.
+
 <img src="./yoo-seungwon.png" alt="In a dark room, a man stands in front of a shattered mirror. Each fragment reflects his face with a different expression, including anger, sadness, fear, and a smile. Blue sound waves extend from near his ear, while the entire scene has a cold and gloomy atmosphere." style="width:50%;" />
 
 ## My Funeral Music
@@ -25,7 +27,7 @@ I would like Coldplay's [*Viva La Vida*](https://youtu.be/dvgZkm1xWPE) to be pla
 
 1. Q1: In the scene where Cha Do-hyun recovers his lost memories, how does “Auditory Hallucination” convey the suffering that he cannot express in words? `Week 6`
 
-2. Q2: In *Shine*(./jung-ahyoung.md), music similarly conveys the protagonist’s psychological pressure and inner turmoil through sound. When a person experiencing suffering struggles to tell their own story, as in Arthur Frank’s chaos narrative, can music convey an illness narrative that the person cannot articulate in words? `Week 13`
+2. Q2: In [*Shine*](./jung-ahyoung.md), music similarly conveys the protagonist’s psychological pressure and inner turmoil through sound. When a person experiencing suffering struggles to tell their own story, as in Arthur Frank’s chaos narrative, can music convey an illness narrative that the person cannot articulate in words? `Week 13`
 
 3. Q3: When I encounter another person’s suffering through music, am I truly listening to their suffering, or am I merely consuming it as a dramatic emotional experience? `Week 15`
 
@@ -37,6 +39,8 @@ I would like Coldplay's [*Viva La Vida*](https://youtu.be/dvgZkm1xWPE) to be pla
 
 《킬미, 힐미》 속 차도현의 질환서사는 복원과 혼돈에서 점차 탐구로 나아간다. 초반의 차도현은 다른 인격들을 통제하여 일상을 되찾으려 하지만, 반복되는 기억의 단절과 정체성의 혼란 속에서 자신의 삶에 대한 통제력을 잃는다. 그러나 [14화](https://youtu.be/pRuZWORmgM4?si=TNSPs_B4-LFnud2T)에서 어린 시절의 기억과 신세기의 기억을 되찾으며, 과거 아버지에게 학대당했던 아이가 오리진이었다는 사실을 깨닫는다. 이 장면에 삽입된 《환청》의 강렬한 랩과 몰아치는 리듬은 잊고 있던 기억을 마주하는 차도현의 심리적 혼란과 고통을 부각한다. 이때 음악은 혼돈을 청각적으로 드러내는 동시에, 차도현이 자신의 과거와 다른 인격의 존재를 이해해 나가는 탐구 서사로의 전환을 강조하는 역할을 한다.
 
+그러나 음악을 통해 전달되는 고통이 곧 차도현의 경험 그 자체라고 할 수 있을까? 「환청」이 들려주는 혼란과 고통은 차도현의 경험을 바탕으로 하되, 음악 창작자의 해석을 거쳐 재구성된 것이다. 따라서 음악은 인물이 말로 표현하지 못하는 고통에 다가갈 수 있도록 돕지만, 그 경험을 온전히 대변하지는 못한다. 이러한 점에서 우리는 음악을 통해 타인의 고통에 공감하는 것과 그 고통을 모두 이해했다고 여기는 것 사이의 차이를 인식할 필요가 있다.
+
 <img src="./yoo-seungwon.png" alt="어두운 공간에서 한 남자가 깨진 거울을 바라보고 있다. 거울의 여러 조각에는 같은 남자의 얼굴이 분노, 슬픔, 두려움, 미소 등 서로 다른 표정으로 비친다. 남자의 귀 옆에는 푸른빛의 음파가 퍼져 있으며, 전체적으로 차갑고 어두운 분위기를 띤다." style="width:50%;" />
 
 ## 나의 장례식 음악
@@ -47,7 +51,7 @@ I would like Coldplay's [*Viva La Vida*](https://youtu.be/dvgZkm1xWPE) to be pla
 
 1. Q1: 차도현이 잃어버렸던 과거의 기억을 되찾는 장면에서 〈환청〉은 그가 말로 표현하지 못하는 고통을 어떻게 전달하는가? `Week 6`
 
-2. Q2: 《샤인》(./jung-ahyoung.md)에서도 음악은 인물의 심리적 압박과 내면의 혼돈을 청각적으로 드러낸다. 아서 프랭크의 혼돈 서사에서처럼 고통을 경험하는 사람이 자신의 경험을 이야기하기 어려울 때, 음악은 그 사람이 말로 풀어내지 못하는 질환서사를 대신 전달할 수 있는가? `Week 13`
+2. Q2: [《샤인》](./jung-ahyoung.md)에서도 음악은 인물의 심리적 압박과 내면의 혼돈을 청각적으로 드러낸다. 아서 프랭크의 혼돈 서사에서처럼 고통을 경험하는 사람이 자신의 경험을 이야기하기 어려울 때, 음악은 그 사람이 말로 풀어내지 못하는 질환서사를 대신 전달할 수 있는가? `Week 13`
 
 3. Q3: 음악을 통해 타인의 고통을 접할 때, 나는 그 사람의 고통에 귀 기울이고 있는 것인가, 아니면 그 고통을 하나의 극적인 감정으로 소비하고 있는 것인가? `Week 15`
 
