@@ -22,9 +22,9 @@ At my funeral, I would like Claude Debussy's ["Clair de lune"](https://youtu.be/
 
 ## My Questions
 
-1. Q1: When the film drops the sound at the concert, Ruby's parents read the song from other listeners' faces, and that night Frank rests his hand on Ruby's throat. Is the song Frank feels through his fingertips the same song I hear through my ears, and if not, what makes it different? `Week 11`
+1. Q1: When the film drops the sound at the concert, Ruby's parents read the song from other listeners' faces, and that night Frank rests his hand on Ruby's throat. Is the song Frank feels through his fingertips the same song I hear through my ears, and if not, what makes it different? And when the sound drops away and I, as a hearing audience member, can only read the song from the faces around me as Ruby's parents do, what is added and what is lost? If what Frank feels is the vibration of his daughter's body, is he hearing the song or Ruby herself, and is separating the two only a habit of those who listen with their ears? `Week 11`
 2. Q2: If only hearing through the ears counts as "listening to music," where would the standard of "normal" listening have to be questioned before Frank's listening through vibration could be called another way of listening rather than a deficit? And when this film is filed in our archive under a diagnostic code for deafness, does that unsettle the standard from within, or does it bring back the medical gaze the film tried to step away from? `Week 2`
-3. Q3: When I try to share music with someone who does not hear the way I do, do I pull them toward my way of listening, or do I move toward theirs, as Frank's hand does? What does listening together ask of each person, as with [two players who listen to each other at one keyboard](./lee-jungsu.md)? `Week 15`
+3. Q3: When I try to share music with someone who does not hear the way I do, do I pull them toward my way of listening, or do I move toward theirs, as Frank's hand does? What does listening together ask of each person, as with [two players who listen to each other at one keyboard](./lee-jungsu.md)? Yet even as I move toward their way of listening, could I still be imposing my own standard, and how would I know that I am truly respecting theirs? `Week 15`
 
 Why these questions matter: Holding on to them, I see Frank's hand not as a substitute for hearing but as a way of listening beside his daughter, and I am made to ask where I stand when I listen to someone else's music.
 
@@ -42,8 +42,8 @@ Why these questions matter: Holding on to them, I see Frank's hand not as a subs
 
 ## 나의 질문
 
-1. Q1: 합창 발표회에서 소리가 지워지자 루비의 부모는 주변 관객의 표정으로 노래를 읽어 내고, 그날 밤 프랭크는 딸의 목에 손을 얹는다. 프랭크가 손끝으로 느낀 노래는 내가 귀로 들은 노래와 같은 노래일까? 다르다면 무엇이 그 노래를 다르게 만드는가? `Week 11`
+1. Q1: 합창 발표회에서 소리가 지워지자 루비의 부모는 주변 관객의 표정으로 노래를 읽어 내고, 그날 밤 프랭크는 딸의 목에 손을 얹는다. 프랭크가 손끝으로 느낀 노래는 내가 귀로 들은 노래와 같은 노래일까? 다르다면 무엇이 그 노래를 다르게 만드는가? 그리고 소리가 끊긴 발표회에서 청인 관객인 내가 루비의 부모처럼 주변 사람들의 표정으로 노래를 '읽어' 낼 때, 그 순간 새로 더해지는 것과 사라지는 것은 무엇일까? 프랭크가 느끼는 것이 딸의 몸이 울리는 진동이라면, 그는 '노래'를 듣는 것일까 '루비'를 듣는 것일까, 그리고 둘을 나누어 듣는 것은 귀로 듣는 사람의 습관일 뿐일까? `Week 11`
 2. Q2: 귀로 듣는 것만을 '음악을 듣는다'고 부른다면, 진동으로 듣는 프랭크의 청취를 결핍이 아니라 또 하나의 듣기로 부르기 위해 우리는 '정상적' 청취의 기준을 어디서부터 다시 물어야 할까? 그리고 이 작품을 청각장애 진단 코드와 함께 우리 아카이브에 올리는 일은 그 기준을 안에서부터 흔드는 일일까, 아니면 영화가 벗어나려 했던 의학적 시선을 다시 불러들이는 일일까? `Week 2`
-3. Q3: 나와 다르게 듣는 사람과 음악을 나누려 할 때, 나는 그 사람을 내 듣기 방식으로 끌어오려 하는가, 아니면 프랭크의 손처럼 그 사람의 방식으로 다가가려 하는가? [한 건반 앞에서 서로의 소리를 들으며 박자를 맞추는 두 연주자](./lee-jungsu.md)처럼, 함께 듣는다는 것은 각자에게 무엇을 요구하는가? `Week 15`
+3. Q3: 나와 다르게 듣는 사람과 음악을 나누려 할 때, 나는 그 사람을 내 듣기 방식으로 끌어오려 하는가, 아니면 프랭크의 손처럼 그 사람의 방식으로 다가가려 하는가? [한 건반 앞에서 서로의 소리를 들으며 박자를 맞추는 두 연주자](./lee-jungsu.md)처럼, 함께 듣는다는 것은 각자에게 무엇을 요구하는가? 그런데 상대의 듣기 방식에 다가가려는 그 노력 속에서도 나는 여전히 내 기준을 강요하고 있지는 않을까? 내가 상대의 방식을 존중하고 있다는 것은 무엇으로 알 수 있을까? `Week 15`
 
 이 질문이 중요한 이유: 이 질문을 붙들면 프랭크의 손을 청력을 대신하는 보조 수단이 아니라 딸 곁에서 듣는 또 하나의 청취로 보게 되고, 내가 누군가의 음악을 들을 때 어디에 서 있는지 스스로 묻게 된다.
