@@ -19,8 +19,11 @@ One of the representative songs in the film's original soundtrack is Don't Forge
 [Through these different stories, viewers can gain a better understanding of the diverse experiences of people living with disabilities.](./jang-kunmyung.md)
 
 In 《A Moment to Remember》, Su-jin's illness narrative can be seen as a transition from a chaos narrative to a quest narrative. At first, she experiences confusion and fear as Alzheimer's disease gradually takes away her memories and sense of identity, which reflects the characteristics of a chaos narrative. However, near the end of the film, Chul-soo recreates the moment when they first met at a convenience store, showing that preserving their love and relationship is meaningful even when the disease cannot be cured. The film's ending song, *Don't Forget Me* by Gummy, emphasizes both the sadness of losing memories and the love that still remains through its emotional vocals and melody. In this way, the music not only expresses the suffering caused by the disease but also conveys the meaning of a quest narrative by showing that love and human relationships can remain valuable even when memories disappear.
+
 ## My Funeral Music
+
 At my funeral, I would like Kim Yon-ja’s [“Amor Fati”](https://www.youtube.com/watch?v=o71z6nDktEI&list=RDo71z6nDktEI&start_radio=1) to be played. This song conveys a message of loving one’s fate and embracing life with a positive attitude. Rather than having my final moments remembered only with sadness, I hope people will remember the happy moments we shared. I want my family and friends to hear this song and encourage them to continue loving their lives and living happily.
+
 ## My Questions
 1. Q1: How does Don't Forget Me express both Su-jin's suffering from memory loss and Chul-soo's sense of loss? To what extent can music fully convey the different forms of suffering experienced by a person with Alzheimer's disease and their family? `Week 6` Related discussion: [Jeon Sunghyun's document](./jeon-sunghyun.md)
 2. Q2: If memory and cognitive abilities are important factors in defining a person's identity, how should we understand Su-jin's identity as she gradually loses her memories due to Alzheimer's disease? Shouldn't a person's dignity and worth still be respected even when their memory and cognitive abilities decline? `Week 11`

@@ -22,8 +22,8 @@ At my funeral, I would like to hear ["Your New Home"](https://www.youtube.com/wa
 
 ## My Questions
 
-1. Q1: When "Addio del passato" opens with a plaintive oboe and a minor-key melody, does the music carry Violetta's pain to the audience, or reshape it into something pleasant to listen to? `Week 6`
-2. Q2: If that song voices not Violetta herself but the redemption the audience wants for her, who is really writing the quest narrative that Frank describes? `Week 13`
+1. Q1: When "Addio del passato" opens with a plaintive oboe and a minor-key melody, does the music carry Violetta's pain to the audience, or reshape it into something pleasant to listen to? And if the opera let us hear her coughing instead, would we draw closer to her pain, or simply close our ears? `Week 6`
+2. Q2: If that song voices not Violetta herself but the redemption the audience wants for her, who is really writing the quest narrative that Frank describes? And by what could we tell a redemption imposed by the audience from a quest Violetta makes for herself? `Week 13`
 3. Q3: When I am moved by suffering turned into beautiful music, am I listening beside the person who suffers, or only admiring the performance, and is the same true for viewers of [another work about genius and illness](./lee-taemin.md)? `Week 15`
 
 Why these questions matter: Holding on to them, I hear a beautiful death aria not as a moving scene but as a record of how someone's pain was erased for those who watch.
@@ -42,8 +42,8 @@ Why these questions matter: Holding on to them, I hear a beautiful death aria no
 
 ## 나의 질문
 
-1. Q1: 「지난날이여 안녕」이 애절한 오보에 독주와 단조 선율로 시작할 때, 그 음악은 비올레타의 고통을 관객에게 전하는가, 아니면 듣기 좋은 형태로 바꾸어 놓는가? `Week 6`
-2. Q2: 그 노래가 비올레타 자신이 아니라 관객이 바라는 구원의 목소리라면, 프랭크가 말한 탐구 서사를 쓰는 사람은 과연 누구인가? `Week 13`
+1. Q1: 「지난날이여 안녕」이 애절한 오보에 독주와 단조 선율로 시작할 때, 그 음악은 비올레타의 고통을 관객에게 전하는가, 아니면 듣기 좋은 형태로 바꾸어 놓는가? 만약 그 대신 그녀의 기침 소리를 그대로 들려준다면, 우리는 그 고통에 더 다가갈까, 아니면 귀를 닫아 버릴까? `Week 6`
+2. Q2: 그 노래가 비올레타 자신이 아니라 관객이 바라는 구원의 목소리라면, 프랭크가 말한 탐구 서사를 쓰는 사람은 과연 누구인가? 그리고 관객이 덧씌운 구원과 비올레타 스스로 만든 탐구를 우리는 무엇으로 구분할 수 있는가? `Week 13`
 3. Q3: 아름다운 음악으로 바뀐 고통에 감동할 때 나는 고통받는 사람 곁에서 듣고 있는가, 아니면 연주를 감상하고 있을 뿐인가? [천재성과 광기를 하나로 묶어 그린 작품](./lee-taemin.md)을 보는 관객도 같은 자리에 서 있지 않은가? `Week 15`
 
 이 질문이 중요한 이유: 이 질문을 붙들면 아름다운 죽음의 아리아를 감동적인 장면이 아니라, 지켜보는 이들을 위해 누군가의 고통이 지워진 기록으로 듣게 된다.

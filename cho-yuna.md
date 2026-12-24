@@ -14,7 +14,7 @@ In *X+Y* (2014), Keaton Henson’s ["Small Hands"](https://youtu.be/9EN9MIa3Kyc?
 
 Nathan’s illness narrative in *X+Y* shifts from a chaos narrative to a quest narrative. Nathan, who has autism spectrum disorder, struggles to understand and express the unfamiliar feeling of love for Zhang Mei, but after talking with his mother about love and loss, he decides to go after her. In this scene, Keaton Henson’s "Small Hands" emphasizes Nathan’s feelings of loss and longing through its lyrics, while the continuously progressing acoustic accompaniment reflects his determination to confront his emotions and move forward. This contrast between the lyrics and the accompaniment supports the transition from emotional chaos to a quest narrative in which Nathan discovers new meaning through human relationships. Here, music functions as a narrative device that portrays not the overcoming or curing of a disability, but the process of understanding one’s emotions and discovering a broader meaning in life.
 
-This work can also be read alongside [Keys to the Heart](./lee-jungsu.md), which also explores autism spectrum disorder. Both films share a quest narrative focused on finding meaning in life in one’s own way, rather than a restitution narrative centered on curing or overcoming disability.
+This work can also be read alongside [*Keys to the Heart*](./lee-jungsu.md), which also explores autism spectrum disorder. Both films share a quest narrative focused on finding meaning in life in one’s own way, rather than a restitution narrative centered on curing or overcoming disability.
 
 ## My Funeral Music
 
@@ -24,9 +24,9 @@ At my funeral, I would like Maren Morris’s ["Background Music"](https://youtu.
 
 1. Q1: In the scene where Nathan goes after Zhang Mei, how effectively does the music express the struggles and suffering that Nathan experiences? `Week 6`
    
-2. Q2: From the perspective of disability aesthetics, might the judgment that Nathan struggles to express his emotions reflect the audience's assumption that verbal expression is the only normal way of communicating emotions? `Week 11`
+2. Q2: From the perspective of disability aesthetics, could assigning meaning to Nathan’s silence and hesitation and interpreting his emotions through music in an attempt to understand his emotional expressions also be another way of interpreting him that remains constrained by the audience’s standards of normality? `Week 11`
 
-3. Q3: When watching films that portray the inner experiences of people with disabilities through music, such as [Keys to the Heart](./lee-jungsu.md), how can I move beyond interpreting their emotions according to my own standards and listen to their individual ways of expressing themselves? `Week 15`
+3. Q3: When watching films that portray the inner experiences of people with disabilities through music, such as [*Keys to the Heart*](./lee-jungsu.md), how can I move beyond interpreting their emotions according to my own standards and listen to their individual ways of expressing themselves? `Week 15`
 
 Why these questions matter: Understanding another person's emotions does not necessarily mean interpreting them in ways that are familiar to me. When seeking to understand the inner experiences of people with disabilities through music, it is important to respect their individual ways of expressing emotions and their agency.
 
@@ -34,7 +34,7 @@ Why these questions matter: Understanding another person's emotions does not nec
 
 # 네이든
 
-영화 《네이든》(2014)에서 키튼 헨슨의 ["Small Hands"](https://youtu.be/9EN9MIa3Kyc?si=C_NgZ2abhh5y_3Ek)(2010)는 자폐 스펙트럼 장애가 있는 네이든이 어머니와 대화를 나눈 뒤 장메이를 다시 만나러 가기로 결심하는 장면에서 사용된다. 네이든은 장메이와의 관계에서 자신이 느끼는 낯선 감정을 이해하고 상대방에게 표현하는 데 어려움을 겪는다. 그는 어머니와 사랑과 상실에 대해 이야기하며 자신의 감정을 마주하고, 장메이를 만나기 위해 행동에 나선다. "I hope for your life / You forget about mine"이라는 가사는 네이든이 느끼는 상실감과 그리움을 강조하는 반면, 포크록 특유의 잔잔하면서도 끊임없이 이어지는 어쿠스틱 반주는 장메이를 서둘러 만나러 가는 상황에 추진력과 긴장감을 더한다. 키튼 헨슨의 여리고 섬세한 음색은 네이든의 불안과 서툰 감정 표현을 연상시키며, 멈추지 않고 이어지는 어쿠스틱 반주는 이러한 어려움에도 자신의 진심을 전하기 위해서 계속해서 나아가려는 네이든의 의지를 드러낸다. 특히 상대방에게 자신을 잊어 달라는 가사와 달리 장메이를 다시 만나러 가는 네이든의 행동은 상실에 대한 두려움과 관계를 이어가고 싶은 마음이 공존하고 있음을 보여준다. 특히 음악은 네이든을 단순히 사회적 소통에 어려움을 겪는 장애인으로 바라보는 시선에서 벗어나, 그의 내면과 감정에 주목하도록 만든다. 이는 음악이 언어로 충분히 표현되지 못하는 감정을 전달하고, 자폐 스펙트럼을 가진 인물을 장애만으로 규정하지 않고 한 개인으로 이해하는 데 기여할 수 있음을 보여준다.
+영화 《네이든》(2014)에서 키튼 헨슨의 [「Small Hands」](https://youtu.be/9EN9MIa3Kyc?si=C_NgZ2abhh5y_3Ek)(2010)는 자폐 스펙트럼 장애가 있는 네이든이 어머니와 대화를 나눈 뒤 장메이를 다시 만나러 가기로 결심하는 장면에서 사용된다. 네이든은 장메이와의 관계에서 자신이 느끼는 낯선 감정을 이해하고 상대방에게 표현하는 데 어려움을 겪는다. 그는 어머니와 사랑과 상실에 대해 이야기하며 자신의 감정을 마주하고, 장메이를 만나기 위해 행동에 나선다. "I hope for your life / You forget about mine"이라는 가사는 네이든이 느끼는 상실감과 그리움을 강조하는 반면, 포크록 특유의 잔잔하면서도 끊임없이 이어지는 어쿠스틱 반주는 장메이를 서둘러 만나러 가는 상황에 추진력과 긴장감을 더한다. 키튼 헨슨의 여리고 섬세한 음색은 네이든의 불안과 서툰 감정 표현을 연상시키며, 멈추지 않고 이어지는 어쿠스틱 반주는 이러한 어려움에도 자신의 진심을 전하기 위해서 계속해서 나아가려는 네이든의 의지를 드러낸다. 특히 상대방에게 자신을 잊어 달라는 가사와 달리 장메이를 다시 만나러 가는 네이든의 행동은 상실에 대한 두려움과 관계를 이어가고 싶은 마음이 공존하고 있음을 보여준다. 특히 음악은 네이든을 단순히 사회적 소통에 어려움을 겪는 장애인으로 바라보는 시선에서 벗어나, 그의 내면과 감정에 주목하도록 만든다. 이는 음악이 언어로 충분히 표현되지 못하는 감정을 전달하고, 자폐 스펙트럼을 가진 인물을 장애만으로 규정하지 않고 한 개인으로 이해하는 데 기여할 수 있음을 보여준다.
 
 영화 《네이든》 속 네이든의 질환서사는 혼돈 서사에서 탐구 서사로 변화하는 양상을 보인다. 자폐 스펙트럼 장애가 있는 네이든은 장메이를 향한 사랑이라는 낯선 감정을 이해하고 표현하는 데 어려움을 겪지만, 어머니와 사랑과 상실에 대해 대화를 나눈 뒤 장메이를 다시 만나러 가기로 결심한다. 이 장면에서 사용되는 키튼 헨슨의 "Small Hands"는 가사를 통해 네이든의 상실감과 그리움을 강조하는 동시에, 끊임없이 이어지는 어쿠스틱 반주를 통해 자신의 감정을 마주하고 앞으로 나아가려는 의지를 드러낸다. 이러한 가사와 반주의 대비는 감정적 혼돈에서 벗어나 타인과의 관계 속에서 새로운 의미를 찾아가는 탐구 서사로의 전환을 뒷받침한다. 이때 음악은 장애의 극복이나 치료가 아닌, 자신의 감정을 이해하고 삶의 의미를 확장해 나가는 과정을 보여주는 서사적 장치로 기능한다. 
 
@@ -48,7 +48,7 @@ Why these questions matter: Understanding another person's emotions does not nec
 
 1. Q1: 네이든이 장메이를 다시 만나러 가는 장면에서 음악은 네이든이 느끼는 시련과 괴로움을 얼마나 잘 표현하는 것일까? `Week 6`
    
-2. Q2: 장애미학의 관점에서 볼 때, 네이든이 감정 표현에 서툴다고 판단하는 것은 언어를 통한 감정 표현만을 정상적인 소통 방식으로 여기는 관객의 기준이 적용된 것이 아닐까? `Week 11`
+2. Q2: 장애미학의 관점에서 볼 때, 네이든의 감정 표현을 이해한다는 이유로 그의 침묵과 망설임에 의미를 부여하고 음악을 통해 감정을 해석하는 것 역시 관객의 정상성 기준을 벗어나지 못한 또 다른 해석 방식은 아닐까? `Week 11`
 
 3. Q3: [《그것만이 내 세상》](./lee-jungsu.md)과 같이 음악을 통해 장애인의 내면을 보여주는 작품을 감상할 때, 나는 상대방의 감정을 나의 기준으로 해석하는 것을 넘어 그 사람만의 표현 방식에 어떻게 귀 기울일 수 있을까? `Week 15`
 

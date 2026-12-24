@@ -22,11 +22,11 @@ At my funeral, I would like Harry Styles’s [“Sign of the Times”](https://w
 
 ## My Questions
 
-1. Q1: In the 1939 radio broadcast, when the steady low-string rhythm of Beethoven’s Allegretto holds the tense pauses between King George VI’s broken syllables, how does that sound shift the audience from merely hearing a stutter to listening attentively to his struggle? `Week 8`
-2. Q2: Seen through Frank’s typology of illness narratives, is a voice that refuses to hide its halting breath beneath fluency still bound to a restitution narrative’s demand for “normal” speech, or has it already moved into a quest narrative? `Week 13`
-3. Q3: When I encounter stories that challenge the norm of vocal or bodily “normality”—both here and in [The Intouchables](./kim-yunsang.md)—am I questioning the boundaries that stigmatize disability, or am I romanticizing another person’s struggle into a comforting tale of overcoming? `Week 2`
+1. Q1: In the 1939 radio broadcast, when the steady low-string rhythm of Beethoven’s Allegretto holds the tense pauses between King George VI’s broken syllables, how does that sound shift the audience from merely hearing a stutter to listening attentively—and in everyday conversations without music, how can we learn to wait through those silences? `Week 8`
+2. Q2: Seen through Frank’s typology of illness narratives, even if a voice that keeps its halting breath moves toward a quest narrative, does the dramatic catharsis of a “successful speech” lead the audience to accept his struggle, or to consume it once again as a restitution narrative? `Week 13`
+3. Q3: When I encounter stories that challenge vocal or bodily “normality”—both here and in [*The Intouchables*](./kim-yunsang.md)—would I still listen to the end if the music disappeared and only labored breathing and silence remained, or is Beethoven’s music wrapping disability into a tolerable tale of overcoming rather than questioning those norms? `Week 2`
 
-Why these questions matter: Holding on to them keeps me from treating Beethoven’s music as mere background that smooths over a stutter, and pushes me to examine how my own standards of “normal” speech shape the way I listen to disabled voices.
+Why these questions matter: Holding on to them keeps me from treating Beethoven’s music as mere background that smooths over a stutter, and pushes me to examine how my own standards of “normal” speech shape the way I listen to disabled voices in everyday life.
 
 # 킹스 스피치
 
@@ -42,8 +42,8 @@ Why these questions matter: Holding on to them keeps me from treating Beethoven�
 
 ## 나의 질문
 
-1. Q1: 1939년 라디오 연설에서 베토벤 〈교향곡 제7번〉 2악장 알레그레토의 규칙적인 저음현 리듬이 조지 6세의 끊기는 발화 사이 공백을 붙잡을 때, 이 소리는 관객이 왕의 말더듬을 단순한 결함으로 흘려 '듣기'에서 멈추지 않고 그의 떨리는 숨결에 주의를 기울이는 '청취'로 어떻게 나아가게 하는가? `Week 8`
-2. Q2: 프랭크의 질환서사 유형으로 이 장면을 다시 들을 때, 유창함 뒤에 숨지 않고 끊긴 호흡을 드러낸 채 이어가는 발화는 여전히 ‘정상적’ 말하기를 요구하는 복원 서사의 틀에 머물러 있는가, 아니면 이미 자신만의 목소리를 찾아가는 탐구 서사로 넘어간 것인가? `Week 13`
-3. Q3: [언터처블: 1%의 우정](./kim-yunsang.md)에서처럼 장애를 바라보는 시선의 전환을 마주할 때, 나는 장애를 낙인찍는 ‘정상성’의 규범을 성찰하고 있는가, 아니면 타인의 고통을 손쉬운 극복 서사로 낭만화하며 소비하고 있는가? `Week 2`
+1. Q1: 1939년 라디오 연설에서 베토벤 〈교향곡 제7번〉 2악장 알레그레토의 규칙적인 저음현 리듬이 조지 6세의 끊기는 발화 사이 공백을 붙잡을 때, 이 소리는 관객을 단순한 '듣기'에서 '청취'로 어떻게 이끌며, 음악이 없는 일상의 대화에서 우리는 그 공백을 어떻게 기다려 줄 수 있는가? `Week 8`
+2. Q2: 프랭크의 질환서사 유형으로 이 장면을 다시 들을 때, 끊긴 호흡을 드러낸 채 이어가는 발화가 탐구 서사로 넘어갔다 하더라도 ‘성공한 연설’이라는 결말이 주는 극적인 카타르시스 때문에 관객은 이를 결국 또 다른 형태의 복원 서사로 소비하게 되는 것은 아닌가? `Week 13`
+3. Q3: [《언터처블: 1%의 우정》](./kim-yunsang.md)에서처럼 장애를 바라보는 시선의 전환을 마주할 때, 만약 베토벤의 음악이 사라지고 더딘 숨소리와 적막만 남아도 나는 그 연설을 끝까지 들을 수 있을까, 아니면 그 음악이 오히려 말더듬을 견딜 만한 극복 서사로 감싸 안아 주고 있는 것일까? `Week 2`
 
-이 질문이 중요한 이유: 이 질문을 붙들면 베토벤의 음악을 말더듬을 덮어 주는 감상적 배경음악으로 소비하지 않고, 내가 당연시해 온 ‘정상적’ 말하기의 기준이 장애인의 목소리를 어떻게 듣고 재단하는지 되돌아보게 된다.
+이 질문이 중요한 이유: 이 질문을 붙들면 베토벤의 음악을 말더듬을 덮어 주는 감상적 배경음악으로 소비하지 않고, 내가 당연시해 온 ‘정상적’ 말하기의 기준이 일상에서 장애인의 목소리를 어떻게 듣고 재단하는지 되돌아보게 된다.
