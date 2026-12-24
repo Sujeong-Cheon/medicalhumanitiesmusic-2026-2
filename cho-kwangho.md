@@ -23,8 +23,8 @@ At my funeral, I would like Roy Kim's ["Nothing Lasts Forever" (영원한 건 �
 ## My Questions
 
 1. Q1: The cello line of the Adagio on the recording goes on without a break, so why does Jackie break down at that very sound? What is she hearing in the recording at that moment? `Week 6`
-2. Q2: If listening to her past playing both confirms her loss and lets her find herself as a musician again, where does Frank's chaos narrative end and the quest narrative begin in this scene? And when the story is told by her family's memoir rather than by Jackie, who decides where that line falls? `Week 13`
-3. Q3: When a real musician's illness and suffering pass through other people's memories to become a film, as in [*Shine*](./kim-kwanwoo.md), at what distance should I listen, standing between the film and the recordings the musician left behind? `Week 15`
+2. Q2: If listening to her past playing both confirms her loss and lets her find herself as a musician again, where does Frank's chaos narrative end and the quest narrative begin in this scene? And when her family's memoir, rather than Jackie herself, shapes her suffering into a beautiful tragedy, does that ending redeem her life, or does it erase the real Jackie who never escaped her pain? `Week 13`
+3. Q3: When a real musician's illness and suffering pass through other people's memories to become a film, as in [*Shine*](./kim-kwanwoo.md), at what distance should I listen, standing between the film and the recordings the musician left behind? And when the two tell different stories, which one should I believe? `Week 15`
 
 Why these questions matter: Holding on to them, I hear the Adagio not as background music for a film but as the voice of a performer who lost her playing to illness. They also make me ask whose voice I am really hearing when someone else tells the story of another person's pain.
 
@@ -43,7 +43,7 @@ Why these questions matter: Holding on to them, I hear the Adagio not as backgro
 ## 나의 질문
 
 1. Q1: 녹음 속 아다지오의 첼로 선율은 끊기지 않고 이어지는데, 재키는 왜 바로 그 소리 앞에서 무너지는가? 그 순간 재키는 녹음에서 무엇을 듣고 있는가? `Week 6`
-2. Q2: 과거의 연주를 다시 듣는 일이 상실을 확인하는 동시에 연주자로서의 자신을 다시 찾는 일이라면, 이 장면에서 프랭크의 혼돈 서사와 탐구 서사는 어디서 갈리는가? 그리고 그 서사를 재키가 아니라 가족의 회고록이 쓸 때, 그 경계는 누가 정하는가? `Week 13`
-3. Q3: [《샤인》](./kim-kwanwoo.md)처럼 실존 음악가의 병과 고통이 다른 사람의 기억을 거쳐 영화가 될 때, 나는 그 영화와 그가 직접 남긴 녹음 사이에서 어떤 거리를 두고 들어야 하는가? `Week 15`
+2. Q2: 과거의 연주를 다시 듣는 일이 상실을 확인하는 동시에 연주자로서의 자신을 다시 찾는 일이라면, 이 장면에서 프랭크의 혼돈 서사와 탐구 서사는 어디서 갈리는가? 그리고 재키가 아니라 가족의 회고록이 그 고통을 아름다운 비극으로 정리할 때, 그 결말은 재키의 삶을 구원하는가, 아니면 끝내 고통에서 벗어나지 못한 실제 재키를 지우는가? `Week 13`
+3. Q3: [《샤인》](./kim-kwanwoo.md)처럼 실존 음악가의 병과 고통이 다른 사람의 기억을 거쳐 영화가 될 때, 나는 그 영화와 그가 직접 남긴 녹음 사이에서 어떤 거리를 두고 들어야 하는가? 그리고 둘이 서로 다른 이야기를 할 때, 나는 어느 쪽을 믿어야 하는가? `Week 15`
 
 이 질문이 중요한 이유: 이 질문을 붙들면 아다지오를 영화의 배경음악이 아니라 병으로 연주를 잃은 연주자가 남긴 목소리로 듣게 된다. 그리고 누군가의 고통을 대신 전하는 이야기를 들을 때, 지금 누구의 목소리를 듣고 있는지 묻게 된다.
