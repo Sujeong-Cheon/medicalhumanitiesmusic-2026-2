@@ -22,11 +22,11 @@ At my funeral, I would like Ennio Morricone's ["Cinema Paradiso (Main Theme)"](h
 
 ## My Questions
 
-1. Q1: When Ada reclaims her piano at Baines's house and plays the repetitive, surging melody of "The Heart Asks Pleasure First," how does her wordless playing reach another person more deeply than spoken language—and if her inner world is validated through audible music, what limits remain for pure silence without any sound medium? `Week 11`
+1. Q1: When Ada reclaims her piano at Baines's house and plays the repetitive, surging melody of "The Heart Asks Pleasure First," how does her wordless playing reach another person more deeply than spoken language? If she had no captivating, audible medium like the piano—or could not perform music at all—would others still listen closely to her silence, and does validating her inner world through music risk replacing spoken-language norms with yet another norm? `Week 11`
 2. Q2: If losing her piano plunges her into a chaos narrative, how does Ada's choice to build relationships through music without recovering speech go beyond Frank's quest narrative and challenge the very norm of spoken-language "restitution"? `Week 13`
 3. Q3: When I encounter another person's voice offered outside speech or hearing—as in [*A Silent Voice*](./oh-kyungseok.md)—am I merely consuming it as an object to interpret, or am I listening as a second-person witness standing beside them? `Week 15`
 
-Why these questions matter: Holding on to these questions keeps me from romanticizing Ada's playing as a beautiful soundtrack for a mute character and pushes me to reflect on the ethics of listening beside non-verbal expression beyond spoken-language norms.
+Why these questions matter: Holding on to these questions keeps me from romanticizing Ada's playing as a beautiful soundtrack for a mute character and pushes me to reflect on the ethics of listening beside silence beyond both spoken-language and musical-ability norms.
 
 # 피아노
 
@@ -42,8 +42,8 @@ Why these questions matter: Holding on to these questions keeps me from romantic
 
 ## 나의 질문
 
-1. Q1: 베인즈의 집에서 피아노를 되찾은 에이다가 「The Heart Asks Pleasure First」의 반복적이고 물결치는 선율을 연주할 때, 말 없는 건반 소리는 어떻게 음성언어보다 더 깊게 타인에게 닿을 수 있을까? 그리고 이처럼 '들리는 매개'로 내면이 증명될 때, 소리가 전혀 없는 순수한 침묵은 어떤 한계에 놓이게 될까? `Week 11`
+1. Q1: 베인즈의 집에서 피아노를 되찾은 에이다가 「The Heart Asks Pleasure First」의 반복적이고 물결치는 선율을 연주할 때, 말 없는 건반 소리는 어떻게 음성언어보다 더 깊게 타인에게 닿을 수 있을까? 만약 피아노처럼 타인을 매혹할 '들리는 매개'가 전혀 없거나 연주조차 할 수 없었다면 인물들과 관객은 그 침묵을 끝까지 들으려 했을까, 그리고 음악으로 내면을 증명하는 시선이 음성언어 중심의 정상성을 또 다른 규범으로 대체하고 있지는 않을까? `Week 11`
 2. Q2: 피아노를 빼앗긴 침묵이 혼돈 서사라면, 말을 되찾지 않은 채 연주만으로 관계를 맺어 가는 에이다의 선택은 프랭크가 말한 탐구 서사를 넘어 음성 중심의 '복원' 규범 자체를 어떻게 흔들고 있을까? `Week 13`
 3. Q3: [《목소리의 형태》](./oh-kyungseok.md)에서처럼 음성이나 청각 바깥의 방식으로 건네지는 타인의 목소리를 마주할 때, 나는 그 소리를 '해석할 대상'으로만 소비하고 있는가, 아니면 그 사람 곁에 머무는 2인칭의 증인으로 듣고 있는가? `Week 15`
 
-이 질문이 중요한 이유: 이 질문들을 붙들면 에이다의 연주를 '말 못 하는 인물의 아름다운 배경음악'으로 낭만화하지 않고, 음성언어 중심의 정상성을 넘어 타인의 비음성적 발화 곁에 서는 청취의 윤리를 고민하게 된다.
+이 질문이 중요한 이유: 이 질문들을 붙들면 에이다의 연주를 '말 못 하는 인물의 아름다운 배경음악'으로 낭만화하지 않고, 음성언어뿐 아니라 연주 능력 중심의 규범까지 넘어 타인의 침묵 곁에 서는 청취의 윤리를 고민하게 된다.

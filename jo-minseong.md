@@ -10,7 +10,7 @@ ICD: C71.9
 
 # The Music Never Stopped
 
-*The Music Never Stopped* (2011) is a film directed by Jim Kohlberg. This American musical drama tells the story of a man who has difficulty forming new memories due to brain damage caused by a brain tumor. I also found it interesting that the film is based on an essay called "The Last Hippie," which is included in Oliver Sacks's book An Anthropologist on Mars. I found the film meaningful because it is based on a real case and shows the relationship between a person with memory impairment and his family through music.
+*The Music Never Stopped* (2011) is a film directed by Jim Kohlberg. This American musical drama tells the story of a man who has difficulty forming new memories due to brain damage caused by a brain tumor. I also found it interesting that the film is based on an essay called "The Last Hippie," which is included in Oliver Sacks's book *An Anthropologist on Mars*. I found the film meaningful because it is based on a real case and shows the relationship between a person with memory impairment and his family through music.
 
 # Music Information
 
@@ -26,7 +26,9 @@ What I found most interesting about the film was that Gabriel usually had diffic
 
 # Reading through the Three Types of Illness Narratives
 
-I think The Music Never Stopped is closer to a quest narrative, although it also includes elements of restitution and chaos. At first, Henry tries to help Gabriel return to his old self, which reminds me of a restitution narrative. The family also experiences confusion because of Gabriel's sudden memory loss, which shows elements of chaos. However, when Gabriel listens to The Beatles and starts talking about their music, I felt that music helps him and his father become closer again. Even though Gabriel cannot completely return to his previous life, he finds a new way to communicate with his father through music, which is why I think this story is closer to a quest narrative.
+I think *The Music Never Stopped* is closer to a quest narrative, although it also includes elements of restitution and chaos. At first, Henry tries to help Gabriel return to his old self, which reminds me of a restitution narrative. The family also experiences confusion because of Gabriel's sudden memory loss, which shows elements of chaos. However, when Gabriel listens to The Beatles and starts talking about their music, I felt that music helps him and his father become closer again. Even though Gabriel cannot completely return to his previous life, he finds a new way to communicate with his father through music, which is why I think this story is closer to a quest narrative.
+
+<img src="./jo-minseong.png" alt="A father is playing the guitar while his son listens to music through headphones, and the two are smiling at each other. Sheet music and musical notes connect the two, while a glowing brain is depicted in the upper right corner. This image represents how music can stimulate memory and help maintain the bond between family members." style="width100%;" />
 
 ## My Funeral Music 
 
@@ -34,13 +36,13 @@ The song I would like to play at my funeral is [You'll Never Walk Alone](https:/
 
 ## My Questions
 
-Q1. Gabriel usually has difficulty keeping a conversation going, but when he listens to music, his expression brightens and he begins to express his memories and feelings. Does this mean that we tend to judge someone's ability to express themselves mainly through speech or language? How should we understand and accept other forms of expression, such as music or body movements? 'Week 11'
+Q1. Gabriel usually has difficulty keeping a conversation going, but when he listens to music, his expression brightens and he begins to express his memories and feelings. Does this mean that when we try to understand others' expressions, we tend to judge them mainly through speech or language? How should we understand and accept other forms of expression, such as music or body movements? 'Week 11'
 
-Q2. Through music, Gabriel gradually reconnects with his past memories and his relationship with his father. However, by the end of the film, he does not completely return to the way he was before. Can classifying a person's experience of illness into categories such as restitution or quest fully explain what that person has gone through? To what extent can illness narratives be explained through a single category? 'Week 13'
+Q2. Through music, Gabriel gradually reconnects with his past memories and his relationship with his father, but even at the end of the film, he does not completely return to the way he was before. Can dividing the experiences of people living with illness into categories such as restitution or quest fully explain what they have gone through? To what extent can illness narratives be explained through a single category? 'Week 13'
 
-Q3. In The Music Never Stopped, Gabriel expresses his memories and feelings through music. In The King's Speech, King George VI continues his speech one phrase at a time with the help of his speech therapist, Lionel Logue. Both characters find their own ways to express themselves, with the patience and support of others along the way. When listening to someone's story, how long should we wait, and how can we stay by their side and support them? 'Week 15'
+Q3. In *The Music Never Stopped*, Gabriel expresses his memories and feelings through music, while in *The King's Speech*, King George VI continues his speech one phrase at a time with the help of his speech therapist, Lionel Logue. In both films, the two characters continue to express themselves in their own ways, with the patience and support of those around them. When listening to others, how much should we respect and wait for their ways of communicating and expressing themselves? Also, how can we make sure that our efforts to be considerate and patient do not become a burden or an interference for them? 'Week 15'
 
-Why These Questions Matter: I think everyone has different ways of expressing their feelings and experiences, and there is no single right way to understand them. Through these questions, I want to think about how we can listen to others and build relationships with them without judging their expressions based on our own standards.
+Why These Questions Matter: I think everyone has different ways of expressing their feelings and experiences through communication, and there is no single correct way to understand them. When communicating with others, I feel it is important to think about how our efforts to understand and care for someone can sometimes become a burden for them. This makes me think about how we can respect another person's way of expressing themselves while also offering appropriate help. Through these questions, I want to think about how we can listen to and understand people who express themselves differently from us, and how we can build relationships based on mutual respect.
 
 # The Music Never Stopped
 
@@ -70,10 +72,10 @@ Why These Questions Matter: I think everyone has different ways of expressing th
 
 ## 나의 질문
 
-Q1. 가브리엘은 평소 대화를 이어가는 데 어려움을 겪지만, 음악을 들으면 표정이 밝아지고 자신의 기억과 감정을 표현한다. 그렇다면 우리는 누군가의 표현을 이해할 때 말이나 언어를 중심으로 판단하고 있는 것은 아닐까? 음악이나 몸짓처럼 다른 방식으로 이루어지는 표현은 어떻게 이해하고 받아들여야 할까? 'week11'
+Q1. 가브리엘은 평소 대화를 이어가는 데 어려움을 겪지만, 음악을 들으면 표정이 밝아지고 자신의 기억과 감정을 표현한다. 그렇다면 우리는 누군가(타인)의 표현을 이해할 때 말이나 언어를 중심으로 판단하고 있는 것은 아닐까? 음악이나 몸짓처럼 다른 방식으로 이루어지는 표현은 어떻게 이해하고 받아들여야 할까? 'Week 11'
 
-Q2. 가브리엘은 음악을 통해 과거의 기억과 아버지와의 관계를 되찾아 가지만, 영화의 끝에서도 이전과 완전히 같은 모습으로 돌아가지는 않는다. 그렇다면 질병을 겪는 사람의 이야기를 복원이나 탐구와 같은 유형으로 구분하는 것이 그 사람의 경험을 충분히 설명할 수 있을까? 질환서사는 어디까지 하나의 유형으로 설명될 수 있을까? 'week13'
+Q2. 가브리엘은 음악을 통해 과거의 기억과 아버지와의 관계를 되찾아 가지만, 영화의 끝에서도 이전과 완전히 같은 모습으로 돌아가지는 않는다. 그렇다면 질병을 겪는 사람의 이야기를 복원이나 탐구와 같은 유형으로 구분하는 것이 그 사람의 경험을 충분히 설명할 수 있을까? 질환서사는 어디까지 하나의 유형으로 설명될 수 있을까? 'Week 13'
 
-Q3. 《The Music Never Stopped》의 가브리엘은 음악을 통해 자신의 기억과 감정을 표현하고, [The King's Speech](./lee-chaeeun.md)에서 조지 6세는 언어치료사 로그의 도움을 받으며 한 구절씩 연설을 이어 간다. 두 인물 모두 자신의 방식으로 표현을 이어 가지만, 그 과정에는 주변 사람의 기다림과 도움이 함께한다. 그렇다면 우리는 누군가의 이야기를 듣는 과정에서 어디까지 기다리고, 어떻게 곁에서 함께해야 할까? 'week15'
+Q3. 《The Music Never Stopped》의 가브리엘은 음악을 통해 자신의 기억과 감정을 표현하고, 《The King's Speech》에서 조지 6세는 언어치료사 로그의 도움을 받으며 한 구절씩 연설을 이어 간다. 두 영화에서 두 인물 모두 자신의 방식으로 표현을 이어 가지만, 그 과정에는 주변 사람의 기다림과 도움이 함께 할 것이다. 그렇다면 우리는 타인의 이야기를 들을 때, 타인이 얘기하는 의사소통의 표현 방식을 어디까지 존중하고 기다려야 하고 또한 타인을 배려하려는 기다림과 도움이 오히려 부담이나 간섭이 되지 않으려면 어떻게 해야 할까? 'Week 15'
 
-이 질문이 중요한 이유: 사람마다 자신의 감정과 경험을 표현하는 방식은 다르며, 이를 이해하는 방법에도 하나의 정답은 없다고 생각한다. 이 질문들을 통해 타인의 표현을 나의 기준으로 판단하지 않고, 그 사람의 이야기를 이해하기 위해 어떤 태도로 듣고 관계를 맺어야 하는지 생각해 보고 싶다.
+이 질문이 중요한 이유: 사람마다 각자 자신의 감정과 경험을 의사소통으로 표현하는 방식은 다르며, 이를 이해하는 방법에도 하나의 정답은 없다고 생각한다. 타인과 의사소통을 할 때, 본인은 타인을 이해하고 배려하려는 행동이 때로는 부담이 될 수도 있다는 점에서, 타인의 표현 방식을 존중하면서도 적절한 도움을 주는 태도에 대해 생각해 볼 필요가 있다고 느꼈다. 이 질문들을 통해 나와 다른 방식으로 표현하는 사람들의 이야기를 어떻게 듣고 이해하며, 서로 존중하는 관계를 만들어 갈 수 있을지 생각해 보고 싶다.

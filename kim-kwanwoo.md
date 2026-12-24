@@ -2,8 +2,8 @@
 Title: Shine
 Year: 1996
 Genre: Film
-Music: Piano Concerto No. 3 in D minor, Op. 30.
-Composer: Rachmaninoff
+Music: Piano Concerto No. 3 in D minor, Op. 30
+Composer: Rachmaninoff (1873-1943)
 Disease: Schizoaffective disorder
 ICD: 6A21
 ---
@@ -27,7 +27,7 @@ At my funeral, I would like Oasis's [「"Don't Look Back in Anger"」](https://w
 
 1. Q1: When Helfgott collapses right after the Rachmaninoff Third, why does the most brilliant sound coincide with his most painful moment? `Week 3`
 2. Q2: When "Flight of the Bumblebee" speaks in place of his scattered words in the restaurant, has he entered a quest narrative in Frank's sense, or does our admiration keep us from hearing the chaos that remains? `Week 13`
-3. Q3: [Yeeun Kim's entry on Shine](./kim-yeeun.md) hears the music as David's own voice. How would I listen to the pain of someone who has no brilliant performance to offer? `Week 15`
+3. Q3: [Yeeun Kim's entry on Shine](./kim-yeeun.md) hears the music as David's own voice. When admiration for David's talent turns into the judgment that "if he can play like that, he must be all right," how does his everyday suffering get buried? And how can we be moved by his performance while still hearing the sounds that this very emotion causes us to miss? `Week 15`
 
 Why these questions matter: They make me ask whether I am listening to a person or only to his talent. They also turn my attention to people whose pain never sounds beautiful.
 
@@ -50,6 +50,6 @@ Why these questions matter: They make me ask whether I am listening to a person 
 
 1. Q1: 헬프갓이 「라흐마니노프 협주곡 3번」을 마치고 쓰러지는 장면에서, 가장 화려한 소리는 왜 가장 아픈 순간과 겹칠까? `Week 3`
 2. Q2: 식당의 「왕벌의 비행」이 그의 흩어진 말을 대신할 때, 그는 프랭크가 말한 탐구 서사로 넘어간 것일까, 아니면 우리가 감탄하느라 남아 있는 혼돈을 듣지 못하는 것일까? `Week 13`
-3. Q3: [김예은의 《샤인》 글](./kim-yeeun.md)은 음악을 데이비드 자신의 목소리로 듣는다. 그렇다면 들려줄 뛰어난 연주가 없는 사람의 아픔을 나는 어떻게 들을 것인가? `Week 15`
+3. Q3: [김예은의 《샤인》 글](./kim-yeeun.md)은 음악을 데이비드 자신의 목소리로 듣는다. 데이비드의 재능에 대한 감탄이 "저렇게 칠 수 있으니 괜찮다"는 판단으로 바뀔 때 그의 일상적 고통은 어떻게 묻히며, 우리는 연주에 감동하면서도 그 감동이 놓치는 소리를 어떻게 들을 수 있을까? `Week 15`
 
 이 질문이 중요한 이유: 내가 사람의 말을 듣는지, 재능에만 귀 기울이는지 돌아보게 한다. 아름다운 소리가 되지 못하는 아픔에도 눈을 돌리게 한다.

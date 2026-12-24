@@ -2,7 +2,7 @@
 Title: Keys to the Heart
 Year: 2018
 Genre: Film
-Music: Piano Concerto No. 1
+Music: Piano Concerto No. 1 in B-flat minor, Op. 23
 Composer: Pyotr Ilyich Tchaikovsky (1840–1893)
 Disease: Autism Spectrum Disorder
 ICD: 6A02
@@ -21,9 +21,9 @@ At my funeral, I would like Earth, Wind & Fire's ["September"](https://www.youtu
 
 Q1: In the gala concert scene, when Jin-tae's forceful chords in Tchaikovsky's Piano Concerto No. 1 lock in with the orchestra, what turns the audience's response from merely hearing a virtuoso performance into truly listening to Jin-tae as a person? `Week 8`
 
-Q2: Both the gala concert and the performance at Ga-yul's house in [Juho Kim's entry](./kim-juho.md) share a common pattern: Jin-tae changes how others see him through exceptional piano skill. When a film earns empathy by foregrounding savant talent, does Jin-tae's playing challenge the standards of normality with his own voice, or does it lean toward romanticizing disability only when it comes with extraordinary ability? `Week 2`
+Q2: Both the gala concert and the performance at Ga-yul's house in [Juho Kim's entry](./kim-juho.md) share a common pattern: Jin-tae changes how others see him through exceptional piano skill. Since extraordinary talent can draw empathy regardless of disability, should Jin-tae's playing be read simply as admiration for a gifted musician, or does it still tread the line of romanticizing disability by making acceptance conditional on exceptional ability? `Week 2`
 
-Q3: Outside the concert hall, when we encounter unfamiliar voices in everyday life with neither a grand stage nor extraordinary talent, where do we stand as listeners? What kind of attitude does it take to listen like a witness or an accompanist who stays beside another person—without distancing them as a diagnostic case or projecting easy sentiment onto them? `Week 15`
+Q3: In Jin-tae's gala concert, does the role of an "accompanist" supporting him belong closer to the orchestra breathing alongside him, or to the audience listening attentively? Outside the concert hall, when we encounter unfamiliar voices whose experience we can never fully grasp, does standing beside them as an accompanist mean striving to understand them, or acknowledging the limits of our understanding while staying present? `Week 15`
 
 Why these questions matter: To be honest, when I first watched *Keys to the Heart*, I too simply marveled at Jin-tae's piano playing and took the scene as a moving story. Yet in my own everyday life, whenever I have encountered someone who speaks hesitantly or communicates in an unfamiliar way, there have been moments when I looked away out of awkwardness or hurried past rather than staying to listen. Looking back, applauding extraordinary talent on stage comes easily, but I still have no ready answer for how to listen patiently to unfamiliar voices when no special skill is there. Holding on to these questions keeps me from settling for easy inspiration or consuming Jin-tae's concert solely as a story of savant genius, and pushes me to keep examining how I actually listen to others once the stage and talent are gone.
 
@@ -41,8 +41,8 @@ Why these questions matter: To be honest, when I first watched *Keys to the Hear
 
 Q1: 갈라 콘서트에서 진태가 치는 차이콥스키 피아노 협주곡 1번의 강렬한 화음이 오케스트라와 맞물리는 순간, 무엇이 관객의 반응을 단순한 연주 '듣기'에서 진태라는 한 사람에게 주의를 기울이는 '청취'로 바꾸어 놓는가? `Week 8`
 
-Q2: [김주호 학우의 글](./kim-juho.md)이 다룬 가율의 집에서의 연주와 갈라 콘서트 무대는 모두 진태가 뛰어난 피아노 실력으로 주변의 시선을 바꾼다는 공통점이 있다. 이처럼 영화가 비범한 재능을 앞세워 공감을 끌어낸다면, 그 연주는 '정상'의 기준을 흔드는 진태의 목소리일까, 아니면 특별한 실력이 있을 때만 장애를 받아들이는 낭만화에 가까울까? `Week 2`
+Q2: [김주호 학우의 글](./kim-juho.md)이 다룬 가율의 집에서의 연주와 갈라 콘서트 무대는 모두 진태가 뛰어난 피아노 실력으로 주변의 시선을 바꾼다는 공통점이 있다. 장애 여부와 무관하게 비범한 재능 자체가 공감을 이끌어 낸다고 볼 수도 있는데, 그렇다면 진태의 연주는 뛰어난 음악가에 대한 순수한 감탄으로 읽어야 할까, 아니면 특별한 실력이 있을 때만 장애를 받아들이는 낭만화의 경계에 서 있는 것일까? `Week 2`
 
-Q3: 그렇다면 화려한 무대도, 특별한 재능도 없는 일상에서 익숙하지 않은 타인의 목소리를 마주할 때 우리는 지금 어떤 자리에 서서 듣고 있을까? 상대를 진단명 속 사례로 거리 두지도, 섣부른 감동을 덧씌우지도 않으면서, 곁에서 받쳐 주는 반주자나 증인처럼 들으려면 어떤 태도가 필요할까? `Week 15`
+Q3: 갈라 콘서트에서 진태의 곁을 받쳐 주는 '반주자'의 자리는 함께 호흡을 맞추는 오케스트라에 가까울까, 아니면 끝까지 귀 기울이는 객석에 가까울까? 그렇다면 무대도 특별한 재능도 없는 일상에서 끝내 완전히 이해할 수 없는 낯선 타인의 목소리를 마주할 때, 반주자처럼 곁에 선다는 것은 상대를 이해하려 애쓰는 태도일까, 아니면 다 이해할 수 없음을 인정한 채 자리를 지키는 태도일까? `Week 15`
 
 이 질문이 중요한 이유: 솔직히 처음 《그것만이 내 세상》을 볼 때는 나 역시 진태의 뛰어난 피아노 연주에 감탄하며 뭉클한 감동으로만 이 장면을 받아들였다. 하지만 막상 일상에서 말이 서툴거나 익숙하지 않은 방식으로 소통하는 사람을 마주쳤을 때는, 끝까지 귀를 기울이기보다 어색함에 시선을 피하거나 서둘러 자리를 지나쳤던 적이 있다. 돌이켜 보니 무대 위 비범한 재능 앞에서 박수를 보내는 일은 쉽지만, 특별한 실력이 없는 일상에서 낯선 타인의 목소리를 끝까지 듣는 일에는 나 스스로도 아직 선뜻 답하기 어렵다. 이 질문들을 붙들면 진태의 협연을 천재적인 극복 서사로만 소비하는 손쉬운 감동에 머무르지 않고, 무대와 재능이 걷힌 일상에서 내가 타인의 목소리를 어떤 태도로 들어야 하는지 계속 고민하고 돌아보게 된다.

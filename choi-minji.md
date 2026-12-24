@@ -19,11 +19,13 @@ Hae-in's illness narrative combines restitution and chaos. Hyun-woo's search for
 At my funeral, I would like Jannabi's ["Summer"](https://www.youtube.com/watch?v=f5wCZ0-3Eos), whose Korean title means "The hot summer night is gone, and what remains looks shabby," to be played. The song was originally a ballad about the loneliness and emptiness after a breakup, but I want to reread its title as the place a life leaves behind once it has passed. Even if what remains after the hot season looks shabby, I believe the memories and people left behind are the clearest proof that my life once shone. I want to play this song for the family and friends who shared that summer with me, hoping they will not grieve for too long but remember those days with a smile.
 
 ## My Questions
-Q1: If "Promise" did not play in the scene where Hae-in's condition worsens after she reveals her illness, how differently would we receive her pain? Without the calm and tender song, would her pain sound rawer, or would it become so hard to bear that we would look away?
+Q1: If "Promise" did not play in the scene where Hae-in's condition worsens after she reveals her illness, how differently would we receive her pain? If we were to look away once the song is gone, would that be because of how the drama is directed, or because of our own habit of listening only to the emotions we can bear? `Week 6`
 
-Q2: When the music voices the chaos Hae-in cannot tell herself through the voice of the person beside her, is it bearing witness to that chaos, or is it turning the chaos into something tellable by wrapping it in a restitution promise of "bringing her back home"?
+Q2: When the music voices the chaos Hae-in cannot tell herself through the voice of the person beside her, is it bearing witness to that chaos, or wrapping it in a restitution promise of "bringing her back home"? If Hae-in had sung the song herself, which would it have come closer to? `Week 13`
 
-Q3: When I cry while listening to the soundtrack of a love story about terminal illness, am I a witness listening beside the person who is ill, or an audience consuming that pain as something moving?
+Q3: When I cry while listening to the soundtrack of a love story about terminal illness, am I a witness listening beside the person who is ill, or an audience consuming that pain as something moving? Is what separates the two the feeling I have while the song plays, or how I remember and respond to that pain after the song ends? (connected to the entry on Uncontrollably Fond) `Week 15`
+
+Why these questions matter: Holding on to them, I hear "Promise" not as background music that makes the scene beautiful, but as a device that decides in whose voice, and how, we are made to hear someone's pain. They also ask where I myself stand as a listener: whether I can stay beside that pain even after the song ends, rather than choosing to hear only the emotions I can bear.
 
 # 눈물의 여왕
 드라마 《눈물의 여왕》에서 클라우드 세포종(교모세포종과 유사한 가상의 질병)에 걸린 홍해인이 자신의 병을 남편 백현우에게 알린 뒤 병세가 악화되어 가는 장면에서 최유리의 [「Promise」](https://www.youtube.com/watch?v=weIz_Vzi-nQ)가 흐른다. 곡은 슬픔을 터뜨리기보다 숨겨 온 마음을 담담하게 고백하듯 흐르며, 병이 깊어져 가는 두 사람의 장면을 조용하고 애틋한 분위기로 채운다. 곡은 질병을 직접 언급하지 않지만, '잊었던 기억 뒤로 너의 젖은 맘을 마주할 때'라는 가사는 기억을 잃어 가는 해인의 상황과 겹친다. 특히 '내 앞에 선 너 무심히 또 지나쳐 혹시라도 놓칠까'라는 가사는, 병 때문에 눈앞의 남편조차 알아보지 못하고 지나칠지 모른다는 해인 자신의 두려움으로도 읽힌다. 이처럼 노래에는 곁을 지키는 사람의 마음뿐 아니라, 질병으로 관계를 잃어 가는 환자의 어려움도 함께 담겨 있다. 화자는 '널 위로하지 못해'라는 무력감에서 '너를 지킬게'라는 다짐을 거쳐 마지막에는 '나를 지켜줘'라고 부탁하는데, 이는 곁을 지키는 사람 역시 지치고 흔들려 기댈 곳이 필요해진다는 것을 보여준다. 클라인먼의 구분으로 보면 이 곡은 병리의 언어로 쓴 '질병(disease)'이 아니라, 환자와 주변 사람들이 고통을 겪고 견디고 반응하는 '질환(illness)'을 그린다. 극 중 백현우가 처음에는 시한부 판정을 사별의 기회로 여기다 점차 곁을 지키는 사람으로 변하는 과정도 이와 맞닿아 있다. 다만 환각이나 쓰러짐 같은 신체적 고통은 가사에 드러나지 않고, 앞서 말한 조용하고 애틋한 분위기 속에 가려진다. 그래서 이 곡은 질병을 함께 견디는 과정으로 그리는 동시에, 그 고통을 사랑의 서사 속에서 미화할 위험도 안고 있다.
@@ -34,8 +36,10 @@ Q3: When I cry while listening to the soundtrack of a love story about terminal 
 내 장례식에서는 잔나비의[「뜨거운 여름밤은 가고 남은 건 볼품없지만」](https://www.youtube.com/watch?v=f5wCZ0-3Eos)이 흘렀으면 한다. 이 곡은 원래 이별 뒤의 쓸쓸함과 허전함을 노래한 발라드지만, 나는 이 제목을 한 사람의 삶이 지나간 자리로 다시 읽고 싶다. 뜨거웠던 시간이 지나고 남은 것이 볼품없어 보일지라도, 그 자리에 남은 추억과 사람들이야말로 내 삶이 빛났다는 가장 분명한 증거라고 생각하기 때문이다. 이 노래를 나와 같은 계절을 함께 보낸 가족과 친구들에게, 너무 오래 슬퍼하지 말고 그 여름을 웃으며 떠올려 달라는 마음으로 들려주고 싶다.
 
 ## 나의 질문
-Q1: 해인이 병을 알린 뒤 병세가 깊어지는 장면에서 「Promise」가 흐르지 않았다면, 우리는 해인의 고통을 어떻게 다르게 받아들였을까? 조용하고 애틋한 노래가 사라진 자리에서, 그 고통은 더 날것으로 들렸을까, 아니면 오히려 견디기 어려워 외면하게 되었을까?
+Q1: 해인이 병을 알린 뒤 병세가 깊어지는 장면에서 「Promise」가 흐르지 않았다면, 우리는 해인의 고통을 어떻게 다르게 받아들였을까? 노래가 사라진 자리에서 그 고통을 외면하게 된다면, 그것은 드라마의 연출 때문일까, 아니면 감당할 수 있는 감정만 골라 들으려는 우리의 청취 습관 때문일까? `Week 6`
 
-Q2: 음악이 해인이 스스로 말하지 못하는 혼돈을 곁에 있는 사람의 목소리로 대신 들려줄 때, 그것은 혼돈을 증언하는 일일까, 아니면 혼돈을 '집으로 돌아가는' 복원의 약속으로 감싸 이야기할 수 있는 것으로 바꿔 버리는 일일까?
+Q2: 음악이 해인이 스스로 말하지 못하는 혼돈을 곁에 있는 사람의 목소리로 대신 들려줄 때, 그것은 혼돈을 증언하는 일일까, 아니면 '집으로 돌아가는' 복원의 약속으로 감싸 버리는 일일까? 만약 이 노래를 해인이 직접 불렀다면, 그 노래는 어느 쪽에 더 가까워졌을까? `Week 13`
 
-Q3: 시한부 사랑 이야기에 흐르는 OST를 들으며 눈물 흘릴 때, 나는 아픈 사람 곁에서 듣는 증인일까, 아니면 그 고통을 감동으로 소비하는 관객일까?
+Q3: 시한부 사랑 이야기에 흐르는 OST를 들으며 눈물 흘릴 때, 나는 아픈 사람 곁에서 듣는 증인일까, 아니면 그 고통을 감동으로 소비하는 관객일까? 그 둘을 가르는 것은 노래를 듣는 동안의 감정일까, 아니면 노래가 끝난 뒤 내가 그 고통을 어떻게 기억하고 대하는지일까? (《함부로 애틋하게》를 다룬 글과 연결) `Week 15`
+
+이 질문이 중요한 이유: 이 질문을 붙들면 「Promise」를 장면을 아름답게 만드는 배경음악이 아니라, 아픈 사람의 고통을 누구의 목소리로, 어떻게 듣게 할지 정하는 장치로 듣게 된다. 그리고 감당할 수 있는 감정만 골라 듣지 않고 노래가 끝난 뒤에도 그 고통 곁에 남아 있을 수 있는지, 듣는 나 자신의 자리를 함께 묻게 된다.
