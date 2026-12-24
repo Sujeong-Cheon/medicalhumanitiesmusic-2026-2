@@ -28,7 +28,7 @@ I would like IU's ["Love wins all"](https://www.youtube.com/watch?v=JleoAppaxi0)
 
 2. Q2: As in [Keys to the Heart](./lee-jungsu.md), how can music express emotions and memories that are difficult to communicate through words? `Week 6`
 
-3. Q3: How can we use music to respect the identity and dignity of people with dementia, even when their memories begin to fade? `Week 15`
+3. Q3: How can we use music to recognize the present emotions of people with dementia and respect their dignity, even when their memories do not return? `Week 15`
 
 Why these questions matter: These questions encourage me to understand people with dementia not only as patients but also as individuals with meaningful emotions, memories, and relationships.
 
@@ -52,6 +52,6 @@ Why these questions matter: These questions encourage me to understand people wi
 
 2. Q2: [그것만이 내 세상](./lee-jungsu.md)에서처럼 음악은 말로 전달하기 어려운 감정과 기억을 어떻게 표현할 수 있을까? `Week 6`
 
-3. Q3: 기억이 희미해지더라도 치매 환자의 정체성과 존엄성을 존중하기 위해 우리는 음악을 어떻게 활용할 수 있을까? `Week 15`
+3. Q3: 기억이 돌아오지 않더라도 음악을 통해 치매 환자의 현재 감정에 주목하고 그들의 존엄성을 존중하려면 어떻게 해야 할까? `Week 15`
 
 이 질문이 중요한 이유: 치매 환자를 단순히 질병을 가진 환자가 아니라 소중한 감정과 기억, 인간관계를 지닌 한 사람으로 바라볼 수 있기 때문이다.

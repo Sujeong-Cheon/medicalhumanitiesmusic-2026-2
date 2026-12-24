@@ -24,7 +24,7 @@ At my funeral, I would like to hear the first movement of Johannes Brahms's [Ein
 ## My Questions
 
 1. Q1: Why must the brass melody that bursts out in the struggle scene turn into a calm, radiant sound in the final transfiguration? Where do the patient's labored breathing and pain go in between? `Week 6`
-2. Q2: If this structure, which seals chaos into an orderly transfiguration, is a restitution narrative in Frank's sense, is its ending a meaning the patient finds for himself, or one added from outside for listeners who cannot bear the chaos? `Week 13`
+2. Q2: If this structure, which seals chaos into an orderly transfiguration, is a restitution narrative in Frank's sense, is its ending a meaning the patient finds for himself, or one added from outside by a twenty-four-year-old composer who had not faced death and by listeners who cannot bear the chaos? `Week 13`
 3. Q3: Do we expect sick people, like [Violetta](./lee-seunghyeon.md), to die beautifully and peacefully? If one day I stand beside someone close to me at the end, will I be able to hear their pain, or only the comfort I want to hear? `Week 14`
 
 Why these questions matter: The beautiful deaths that art has portrayed can become our expectations of real dying, making it harder for sick people to show their pain as it is. To ask how music makes death beautiful is, in the end, to ask whether we can stay beside someone at the end and hear their pain without turning away.
@@ -45,7 +45,7 @@ Why these questions matter: The beautiful deaths that art has portrayed can beco
 ## 나의 질문
 
 1. Q1: 사투 장면에서 터져 나오던 금관 선율은 왜 마지막 변용에서 고요하고 찬란한 소리로 바뀌어야 했을까? 그 사이에서 환자의 가쁜 숨과 통증은 어디로 사라졌을까? `Week 6`
-2. Q2: 혼돈을 질서 있는 변용으로 봉합하는 이 구조가 프랭크가 말한 복원 서사라면, 그 결말은 환자가 스스로 찾은 의미일까, 아니면 혼돈을 견디지 못하는 듣는 이를 위해 바깥에서 덧붙인 의미일까? `Week 13`
+2. Q2: 혼돈을 질서 있는 변용으로 봉합하는 이 구조가 프랭크가 말한 복원 서사라면, 그 결말은 환자가 스스로 찾은 의미일까, 아니면 죽음을 겪어 보지 않은 스물네 살의 작곡가와 혼돈을 견디지 못하는 듣는 이가 바깥에서 덧붙인 의미일까? `Week 13`
 3. Q3: 우리는 아픈 사람에게도 [비올레타](./lee-seunghyeon.md)처럼 아름답고 평온한 죽음을 기대하고 있지 않은가? 언젠가 내가 가까운 사람의 마지막 곁에 서게 된다면, 나는 그 사람의 고통을 들을 수 있을까, 아니면 내가 듣고 싶은 위로만 듣게 될까? `Week 14`
 
 이 질문이 중요한 이유: 예술이 그려 온 아름다운 죽음은 실제 임종을 바라보는 우리의 기대가 되어, 아픈 사람이 자기 고통을 있는 그대로 드러내기 어렵게 만들 수 있다. 음악이 죽음을 어떻게 아름답게 만드는지 묻는 일은, 결국 우리가 누군가의 마지막 곁에서 그 사람의 고통을 외면하지 않고 들을 수 있는지를 묻는 일이다.

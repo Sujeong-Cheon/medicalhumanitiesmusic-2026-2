@@ -23,8 +23,8 @@ At my funeral, I would like the hymn ["Higher Ground"](https://www.youtube.com/w
 ## My Questions
 
 1. Q1: Why does Jo-ha begin to understand his brother only after hearing the relentless sound of Jin-tae's "Moonlight" third movement, rather than through words? `Week 6`
-2. Q2: Does this moment of understanding through sound mark the start of a quest narrative that frees Jin-tae from being "someone to be fixed," or does it still carry the restitution expectation that talent offsets disability? `Week 13`
-3. Q3: When I am moved by the talent of a person with a disability, am I listening beside them or merely watching? When a patient's pain sounds beautiful as a love song (["Promise" in *Queen of Tears*](./choi-minji.md)), am I still listening beside the patient? `Week 15`
+2. Q2: If Jo-ha could begin to understand Jin-tae even through a clumsy performance rather than the virtuosic "Moonlight" movement, would that be a quest narrative free of restitution expectations, or does the understanding still rely on the display of talent? `Week 13`
+3. Q3: Is being moved by the talent of a person with a disability the same as understanding them, or does it create another standard through which I look at disability? When a patient's pain sounds beautiful as a love song (["Promise" in *Queen of Tears*](./choi-minji.md)), am I still listening beside the patient? `Week 15`
 
 Why these questions matter: Holding on to them, I hear the "Moonlight" movement not as a display of talent but as sound that one person has offered to another.
 
@@ -43,8 +43,8 @@ Why these questions matter: Holding on to them, I hear the "Moonlight" movement 
 ## 나의 질문
 
 1. Q1: 진태가 치는 「월광」 3악장의 쉴 새 없이 몰아치는 소리를 들은 조하는, 왜 말이 아니라 이 소리를 듣고서야 동생을 이해하기 시작할까? `Week 6`
-2. Q2: 소리로 진태를 이해하게 되는 이 순간은 진태를 '고쳐야 할 대상'에서 벗어나게 하는 탐구 서사의 시작일까, 아니면 재능이 장애를 상쇄해 준다는 복원 서사의 기대가 여전히 남아 있는 것일까? `Week 13`
-3. Q3: 장애가 있는 사람의 재능에 감동할 때, 나는 그 사람의 곁에서 듣고 있는가, 구경하고 있는가? 환자의 아픔이 사랑 노래로 아름답게 들릴 때([《눈물의 여왕》의 「Promise」](./choi-minji.md))에도 나는 그 곁에서 듣고 있을까? `Week 15`
+2. Q2: 조하가 진태를 이해하기 시작하는 순간이 「월광」의 뛰어난 기교가 아니라 서툰 연주에서도 가능했다면, 그것은 복원 서사의 기대가 걷힌 탐구 서사일까, 아니면 여전히 재능이 드러나는 순간에 기대고 있는 것일까? `Week 13`
+3. Q3: 장애가 있는 사람의 재능에 감동하는 것은 그 사람을 이해하는 일일까, 아니면 재능이라는 또 다른 기준으로 장애를 바라보는 일일까? 환자의 아픔이 사랑 노래로 아름답게 들릴 때([《눈물의 여왕》의 「Promise」](./choi-minji.md))에도 나는 그 곁에서 듣고 있을까? `Week 15`
 
 이 질문이 중요한 이유: 이 질문들을 붙들면 「월광」을 재능의 시연이 아니라 한 사람이 건넨 소리로 듣게 된다.
 

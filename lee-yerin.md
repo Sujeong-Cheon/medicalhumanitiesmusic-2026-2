@@ -22,7 +22,7 @@ At my funeral, I would like ["Bravo, My Life!"](https://youtu.be/0xG_ZOAEv18?si=
 
 ## My Questions
 
-1. Q1: When Ruby performs “Both Sides, Now” during her audition, the judges experience the song through her voice and melody, while her family experiences it through her signing and facial expressions. How can they share the same music through different senses? `Week 11`
+1. Q1: When Ruby performs “Both Sides, Now” during her audition, the judges experience the song through her voice and melody, while her family experiences it through her signing and facial expressions. If they experience music through different senses and feel different emotions, what does it mean for them to share the same music? `Week 11`
 2. Q2: In [*Twinkling Watermelon*](./kim-bokyoung.md), Yi-chan also conveys a song through sign language to Cheong-ah, who is Deaf. Considering both works, to what extent is it justified to treat the way most people experience music as the normal standard for musical appreciation, and how should that standard be established? `Week 2`
 3. Q3: When sharing music with someone who experiences the world through different senses, what should I pay attention to in order to understand their experience without judging it by my own standards? `Week 15`
 
@@ -32,7 +32,7 @@ Why these questions matter: These questions encourage me to see music not merely
 
 션 헤이더 감독의 《코다》(2021)는 청각장애인 가족 중 유일하게 소리를 들을 수 있는 루비 로시가 가수의 꿈과 가족에 대한 책임 사이에서 갈등하는 이야기를 다룬다. 영화에서 루비는 버클리 음악대학 입학 오디션 중 캐나다의 싱어송라이터 조니 미첼(1943년 출생)이 1967년에 작곡한 [「Both Sides, Now」](https://youtu.be/QUAg5sJEDww)를 부른다. 이 노래는 사랑과 인생을 바라보는 관점이 경험에 따라 달라진다는 내용을 담고 있다. 노래에 담긴 서로 다른 관점은 청각장애인 가족과 청인 중심의 음악 세계 사이에서 갈등하는 루비의 상황과도 연결된다. 루비는 피아노 반주에 맞춰 노래를 부르며 수어로 가사를 전달하고, 점차 풍부한 울림을 지닌 목소리로 감정을 표현한다. 이는 가수의 꿈과 가족에 대한 책임 사이에서 갈등하던 루비가 어느 한쪽을 포기하는 대신, 자신이 꿈꾸는 음악 세계를 가족과 공유하며 서로 다른 두 세계를 연결해 나가는 모습으로 해석할 수 있다. 심사위원들이 루비의 목소리와 선율을 들으며 음악을 감상하는 반면, 객석에서 이를 지켜보는 가족은 루비의 수어와 표정을 통해 노래에 담긴 감정을 느낀다. 부모가 자신들을 향해 노래하는 루비를 감동과 자부심이 담긴 표정으로 바라보는 모습은 음악이 소리뿐만 아니라 시각적 표현을 통해서도 감정을 전달할 수 있음을 보여준다. 영화는 청각장애를 단순히 극복해야 할 한계로 나타내기보다, 음악을 경험하는 정상적인 방식이 반드시 청각에 의존해야 하는지에 대한 의문을 제기한다. 이는 정상성(Normality) 개념과 연결되며, 청각 중심의 음악 경험을 당연한 기준으로 여기는 사회적 인식이 청각장애인의 다양한 음악 경험을 충분히 인정하고 있는지 돌아보게 한다. 이처럼 영화는 음악이 서로 다른 방식으로 세상을 경험하는 사람들 사이에서 정서적 연결을 만들어 낼 수 있음을 보여준다. 
 
-아서 프랭크의 질환서사 유형을 적용하면 《코다》 속 루비의 청각장애인 부모와 오빠의 이야기는 탐구 서사에 가깝다고 볼 수 있다. 이들의 이야기는 청력의 회복이 아닌, 청인인 루비의 경험을 이해하고 받아들이며 가족 간의 갈등을 해소해 나가는 과정에 초점을 둔다. 특히 루비가 입학 오디션에서「Both Sides, Now」를 부르며 수어로 가사를 전달하는 장면에서 부모와 오빠는 자신들의 방식으로 루비가 꿈꾸는 음악 세계를 경험한다. 해당 장면에서 음악은 장애를 극복하기 위한 수단이 아니라 서로 다른 삶의 경험을 이해하고 새로운 의미를 발견하며 가족 간의 관계를 변화시키는 매개체로 작용한다. 또한 [같은 영화를 다룬 글](./sung-minje.md)과 함께 읽으면 좋다. 이 글은 다른 노래와 장면을 중심으로 루비의 아버지가 목소리의 진동을 통해 음악을 느끼는 모습을 분석하여, 음악이 청각뿐 아니라 촉각을 통해서도 경험될 수 있다는 점을 보여준다.
+아서 프랭크의 질환서사 유형을 적용하면《코다》속 루비의 청각장애인 부모와 오빠의 이야기는 탐구 서사에 가깝다고 볼 수 있다. 이들의 이야기는 청력의 회복이 아닌, 청인인 루비의 경험을 이해하고 받아들이며 가족 간의 갈등을 해소해 나가는 과정에 초점을 둔다. 특히 루비가 입학 오디션에서「Both Sides, Now」를 부르며 수어로 가사를 전달하는 장면에서 부모와 오빠는 자신들의 방식으로 루비가 꿈꾸는 음악 세계를 경험한다. 해당 장면에서 음악은 장애를 극복하기 위한 수단이 아니라 서로 다른 삶의 경험을 이해하고 새로운 의미를 발견하며 가족 간의 관계를 변화시키는 매개체로 작용한다. 또한 [같은 영화를 다룬 글](./sung-minje.md)과 함께 읽으면 좋다. 이 글은 다른 노래와 장면을 중심으로 루비의 아버지가 목소리의 진동을 통해 음악을 느끼는 모습을 분석하여, 음악이 청각뿐 아니라 촉각을 통해서도 경험될 수 있다는 점을 보여준다.
 
 ## 나의 장례식 음악
 
@@ -40,7 +40,7 @@ Why these questions matter: These questions encourage me to see music not merely
 
 ## 나의 질문
 
-1. Q1: 루비가 오디션에서「Both Sides, Now」를 부를 때, 심사위원은 목소리와 선율을 통해, 가족은 수어와 표정을 통해 노래를 경험한다. 이들은 서로 다른 감각으로 어떻게 하나의 음악을 공유할 수 있을까? `Week 11`
+1. Q1: 루비가 오디션에서「Both Sides, Now」를 부를 때,심사위원은 목소리와 선율을 통해, 가족은 수어와 표정을 통해 노래를 경험한다. 이들이 서로 다른 감각으로 음악을 경험하고 각기 다른 감정을 느낀다면, 하나의 음악을 공유한다는 것은 어떤 의미일까? `Week 11`
 2. Q2: [《반짝이는 워터멜론》](./kim-bokyoung.md)에서도 이찬이 청각장애인 청아에게 수어로 노래를 전달하는 장면이 등장한다. 두 작품을 통해 볼 때, 다수의 사람들이 음악을 경험하는 방식을 음악 감상의 정상적인 기준으로 삼는 것은 얼마나 타당하며, 그 기준은 어떻게 정해져야 할까? `Week 2`
 3. Q3: 나와 다른 감각으로 세상을 경험하는 사람과 음악을 공유할 때, 나의 경험을 기준으로 상대방을 판단하지 않고 그 사람의 경험을 이해하기 위해 나는 무엇에 귀 기울여야 할까? `Week 15`
 

@@ -16,6 +16,18 @@ In [*Extraordinary Attorney Woo*](https://www.youtube.com/watch?v=Plwvhmbb3JA&t=
 
 Woo Young-woo's narrative cannot be a restitution narrative, because autism is not an illness from which she will recover and return to a former self. In Episode 1, frozen before the revolving door, she is closer to chaos: the ordinary sequence of her day, walking into the building, simply breaks off there. In the finale she crosses the same door alone in waltz steps, and *Revolving Door Invites You to Dance* turns that crossing into a quest, in which the obstacle remains but she has found her own way through it. Here the music marks the shift between the two types: the beat Jun-ho once counted aloud for her becomes a rhythm she counts on her own, which means she no longer needs someone beside her to go in and out of her workplace. Yet because this quest ends with her adapting to the door, the music also resolves the chaos of Episode 1 more gracefully than it may be lived.
 
+## My Funeral Music
+
+At my funeral I would like [*Remember Me*](https://www.youtube.com/watch?v=M3AQm6lFeNo), written by Kristen Anderson-Lopez and Robert Lopez for Disney/Pixar's *Coco* (2017), to be played. In the film, Miguel sings it with his guitar to his great-grandmother Coco, whose memory has faded, and the song brings back her memory of her father. In the world of *Coco*, the dead disappear for good only when no one living remembers them, so a funeral is not the end of a story but the start of remembering. I want everyone who comes to hear this song, not to send me off in sorrow, but to keep me in their memories and talk about me now and then.
+
+## My Questions
+
+1. Q1: In the finale, when Woo Young-woo crosses the revolving door alone in waltz steps, whose rhythm is that three-beat count: the one Lee Jun-ho handed her, or one she has made her own, and from whose position does the drama ask us to hear it? `Week 2`
+2. Q2: If, as in Dorschel's idea of sublimation, the music turns her struggle at the door into a beautiful waltz, does that beauty lighten Woo's burden, or does it spare those of us listening from having to see the burden at all? Had an ordinary door stood beside the revolving one, what kind of music would *Revolving Door Invites You to Dance* have needed to be? `Week 6`
+3. Q3: When I watch someone dance through a door that never changes, as Quasimodo longs to [walk out of a tower built to keep him in](./yeon-sumin.md), am I standing as a witness to that door or as a relieved spectator applauding the dance, and what sounds and silences, instead of a beautiful waltz, would I have to hear in order to stand beside that person and ask for the door itself to change? `Week 15`
+
+Why these questions matter: Holding on to them, I hear the revolving-door scene not as a moving story of overcoming but as testimony about an environment that stayed the same. They also remind me that the one applauding is part of the society that left the door as it was.
+
 # 이상한 변호사 우영우
 
 <img src="./you-minseo.png" alt="날개가 세 개인 회전문을 위에서 본 모습으로, 세 칸에 1, 2, 3이 적혀 있고 화살표가 왈츠 박자에 맞춰 도는 방향을 보여 준다." style="width:25%;" />
@@ -24,26 +36,14 @@ Woo Young-woo's narrative cannot be a restitution narrative, because autism is n
 
 우영우의 이야기는 복원 서사가 될 수 없는데, 자폐 스펙트럼은 치료해서 예전 상태로 돌아가는 병이 아니기 때문입니다. 1화에서 회전문 앞에 멈춰 선 우영우는 건물로 들어가는 하루의 흐름이 그 자리에서 끊긴다는 점에서 혼돈 서사에 가깝습니다. 최종화에서 우영우가 같은 회전문을 혼자 왈츠 스텝으로 통과할 때 《회전문왈츠》는 이 장면을 탐구 서사로 바꾸는데, 회전문은 그대로 남아 있어도 우영우가 그 문을 지나는 자기만의 방법을 찾았기 때문입니다. 이 장면에서 음악은 두 유형 사이의 전환을 알리는 장치로, 1화에서 이준호가 대신 세어 주던 박자를 이제는 우영우가 스스로 세면서 누군가 곁에 없어도 일터에 드나들 수 있게 됩니다. 다만 이 탐구가 결국 문에 적응하는 것으로 끝나기 때문에, 음악은 1화의 혼돈을 실제로 겪는 것보다 더 우아하게 마무리해 버리기도 합니다.
 
-## My Funeral Music
-
-At my funeral I would like [*Remember Me*](https://www.youtube.com/watch?v=M3AQm6lFeNo), written by Kristen Anderson-Lopez and Robert Lopez for Disney/Pixar's *Coco* (2017), to be played. In the film, Miguel sings it with his guitar to his great-grandmother Coco, whose memory has faded, and the song brings back her memory of her father. In the world of *Coco*, the dead disappear for good only when no one living remembers them, so a funeral is not the end of a story but the start of remembering. I want everyone who comes to hear this song, not to send me off in sorrow, but to keep me in their memories and talk about me now and then.
-
 ## 나의 장례식 음악
 
 내 장례식에서는 크리스틴 앤더슨로페즈와 로버트 로페즈가 디즈니·픽사 영화 《코코》(2017)를 위해 만든 [《리멤버 미(Remember Me)》](https://www.youtube.com/watch?v=M3AQm6lFeNo)가 연주되었으면 합니다. 영화에서 미겔은 기억이 흐려진 증조할머니 코코에게 기타를 치며 이 노래를 불러 주고, 코코는 노래를 들으며 아버지에 대한 기억을 되찾습니다. 《코코》의 세계에서 죽은 사람은 산 사람 중 누구도 자신을 기억하지 않을 때 비로소 완전히 사라지기 때문에, 장례식은 이야기의 끝이 아니라 기억하기의 시작이 됩니다. 이 노래를 장례식에 온 모든 사람에게 들려주어, 슬퍼하며 보내기보다 나를 기억 속에 간직하고 가끔 내 이야기를 나눠 주었으면 합니다.
 
-## My Questions
-
-1. Q1: In the finale, when Woo Young-woo crosses the revolving door alone in waltz steps, whose rhythm is that three-beat count: the one Lee Jun-ho handed her, or one she has made her own, and from whose position does the drama ask us to hear it? `Week 2`
-2. Q2: If, as in Dorschel's idea of sublimation, the music turns her struggle at the door into a beautiful waltz, does that beauty lighten Woo's burden, or does it spare those of us listening from having to see the burden at all? `Week 6`
-3. Q3: When I watch someone dance through a door that never changes, as Quasimodo longs to [walk out of a tower built to keep him in](./yeon-sumin.md), what exactly am I applauding, and what would I have to hear in order to stand beside that person and ask for the door itself to change? `Week 15`
-
-Why these questions matter: Holding on to them, I hear the revolving-door scene not as a moving story of overcoming but as testimony about an environment that stayed the same. They also remind me that the one applauding is part of the society that left the door as it was.
-
 ## 나의 질문
 
 1. Q1: 최종화에서 우영우가 혼자 왈츠 스텝으로 회전문을 지날 때, 그 3박자는 이준호가 건넨 리듬일까, 우영우가 자기 것으로 만든 리듬일까? 드라마는 그 리듬을 누구의 자리에서 듣게 하는가? `Week 2`
-2. Q2: 도르셸이 말한 '승화'처럼 음악이 회전문 앞의 어려움을 아름다운 왈츠로 바꿀 때, 그 아름다움은 우영우의 짐을 덜어 주는가, 아니면 듣는 우리가 그 짐을 보지 않아도 되게 해 주는가? `Week 6`
-3. Q3: 바뀌지 않는 문 앞에서 누군가 춤추듯 통과하는 모습을 볼 때, 그리고 [자신을 가두는 종탑 밖으로 나가고 싶어 하는 콰지모도](./yeon-sumin.md)를 볼 때, 나는 무엇에 박수를 보내고 있는가? 그 사람 곁에 서서 문 자체를 바꾸자고 말하려면 나는 무엇을 들어야 하는가? `Week 15`
+2. Q2: 도르셸이 말한 '승화'처럼 음악이 회전문 앞의 어려움을 아름다운 왈츠로 바꿀 때, 그 아름다움은 우영우의 짐을 덜어 주는가, 아니면 듣는 우리가 그 짐을 보지 않아도 되게 해 주는가? 회전문 옆에 일반 문이 놓여 있었다면 《회전문왈츠》는 어떤 음악이어야 했을까? `Week 6`
+3. Q3: 바뀌지 않는 문 앞에서 누군가 춤추듯 통과하는 모습을 볼 때, 그리고 [자신을 가두는 종탑 밖으로 나가고 싶어 하는 콰지모도](./yeon-sumin.md)를 볼 때, 나는 그 문을 지켜보는 증인의 자리에 서 있는가, 춤에 박수를 보내며 안도하는 구경꾼의 자리에 서 있는가? 그 사람 곁에 서서 문 자체를 바꾸자고 말하려면 나는 아름다운 왈츠 대신 어떤 소리와 침묵을 들어야 하는가? `Week 15`
 
 이 질문이 중요한 이유: 이 질문을 붙들면 회전문 장면을 '극복의 감동'이 아니라 바뀌지 않은 환경에 대한 증언으로 듣게 됩니다. 또 박수를 보내는 나 자신도 그 문을 그대로 둔 사회의 일부라는 점을 돌아보게 됩니다.

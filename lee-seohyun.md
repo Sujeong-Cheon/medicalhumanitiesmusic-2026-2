@@ -23,7 +23,7 @@ At my funeral, I hope [Time Walking on Memories](https://youtu.be/WmvZFkaftUo?si
 ## My Questions
 
 1. Q1: Why does David’s playing in the small restaurant sound so effortless and joyful amid casual chatter, whereas his Royal College of Music performance of Rachmaninoff’s concerto ends in suffocating collapse? `Week 13`
-2. Q2: If the conservatory stage enforces a rigid standard of bodily and technical "correctness," does his later unpolished playing represent artistic decline, or a liberation from oppressive norms? `Week 12`
+2. Q2: If musical discipline can both enable expression and become oppressive, does David's later unpolished playing in the restaurant truly escape evaluation—or do the guests' cheers, and our own view of it as "liberation," simply impose another standard of genius and tragic narrative? `Week 12`
 3. Q3: Outside institutional standards of perfection, what allows music to become a genuine bridge for human connection rather than a lonely test of ability, much like the shared understanding in [A Silent Voice](./oh-kyungseok.md)? `Week 11`
 
 Why these questions matter: Asking these questions shifts my focus from David's clinical diagnosis to the social spaces around him, making me reconsider how music can welcome vulnerability instead of judging it.
@@ -43,7 +43,7 @@ Why these questions matter: Asking these questions shifts my focus from David's 
 ## 나의 질문
 
 1. Q1: 왕립음악원 무대에서 숨 막히는 붕괴로 끝났던 데이비드의 연주가, 훗날 손님들의 웅성거림이 섞인 작은 레스토랑에서는 어떻게 그토록 가볍고 자유로운 선율로 울려 퍼질 수 있었을까? `Week 13`
-2. Q2: 음악원 무대가 신체적·기술적 '올바름'의 기준을 엄격히 강요하는 공간이었다면, 훗날 정제되지 않은 그의 레스토랑 연주는 기량의 퇴보일까, 아니면 억압적인 규범으로부터의 해방일까? `Week 12`
+2. Q2: 음악적 규율이 표현의 자유를 열어 주기도 하면서 억압으로 바뀔 수 있다면, 훗날 정제되지 않은 데이비드의 레스토랑 연주는 정말 평가에서 벗어난 해방일까—아니면 손님들의 환호와 이를 '해방'으로 읽는 우리의 시선 역시 '천재의 기구한 서사'와 연주 실력이라는 또 다른 기준을 대고 있는 걸까? `Week 12`
 3. Q3: 제도권이 정해둔 완벽함의 기준 밖에서, 음악이 외로운 능력의 시험대가 아니라 [《목소리의 형태》](./oh-kyungseok.md)에서처럼 타인과 이어지는 진정한 소통의 다리가 되려면 무엇이 필요할까? `Week 11`
 
 이 질문이 중요한 이유: 이 질문들을 따라가면 데이비드의 병리적 증상 자체보다 그를 둘러싼 공간과 시선에 주목하게 되며, 음악이 취약함을 평가하는 대신 품어주는 방식을 고민하게 된다.

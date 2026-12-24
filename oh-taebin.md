@@ -23,7 +23,7 @@ At my funeral, I would like Billy Joel's ["Piano Man"](https://www.youtube.com/w
 ## My Questions
 
 1. Q1: Arthur is shunned on the bus for his uncontrollable laughter, so why, on the staircase, is he surrounded instead by "Hey!", a chant made for a whole crowd to shout along to? `Week 2`
-2. Q2: If my body starts moving to that "Hey!" before I have time to interpret it, is that what Abbate calls drastic listening, and can I still notice the film tying illness to violence while the music has hold of me? And is feeling uneasy enough for me to say I have heard Arthur's own voice? `Week 15`
+2. Q2: If my body involuntarily moves to that "Hey!" (what Abbate calls drastic listening) even as I feel uneasy about Arthur's violence, how far can the sensory pleasure of music and ethical judgment truly remain separate—and is that uneasy tension enough to say I have heard Arthur's own voice? `Week 15`
 3. Q3: When music becomes the voice of a person living with mental illness, as in [*Next to Normal*](./park-hamin.md), and when it becomes other people's cheering, as in *Joker*, how does each shape the way society hears mental illness, and which of the two am I quicker to applaud? What would it mean to listen beside Arthur's voice in his notebook, as a second-person witness? `Week 3`
 
 Why these questions matter: Holding on to them keeps me from enjoying the staircase scene as mere spectacle and makes me ask whose voice the music is covering and where I am standing as I listen.
@@ -43,7 +43,7 @@ Why these questions matter: Holding on to them keeps me from enjoying the stairc
 ## 나의 질문
 
 1. Q1: 버스에서는 참을 수 없는 웃음 때문에 외면당하던 아서가, 왜 계단 장면에서는 여럿이 함께 외치도록 만들어진 "Hey!"에 둘러싸이는가? `Week 2`
-2. Q2: 해석할 틈도 없이 내 몸이 먼저 "Hey!"에 박자를 맞춘다면 그것은 아바테가 말한 체험적 듣기일까? 음악에 붙들린 그 순간에도 나는 영화가 병과 폭력을 엮는 방식을 알아차릴 수 있을까? 또 불편함을 느끼는 것만으로 아서의 목소리를 들었다고 할 수 있을까? `Week 15`
+2. Q2: 아서의 폭력에 불편함을 느끼면서도 내 몸이 무의식적으로 "Hey!"에 박자를 맞춘다면(아바테의 체험적 듣기), 음악을 즐기는 감각적 경험과 장면에 대한 윤리적 판단은 어디까지 분리될 수 있을까? 그리고 그 불편한 긴장만으로 아서의 목소리를 들었다고 할 수 있을까? `Week 15`
 3. Q3: [《넥스트 투 노멀》](./park-hamin.md)처럼 음악이 정신질환을 겪는 당사자의 목소리가 될 때와 《조커》처럼 남들의 환호가 될 때, 사회는 정신질환을 각각 어떻게 듣게 되는가? 그리고 나는 둘 중 어느 쪽에 더 쉽게 박수를 보내는가? 수첩 속 아서의 목소리 곁에서 듣는다는 것, 곧 2인칭 증인이 된다는 것은 무엇일까? `Week 3`
 
 이 질문이 중요한 이유: 이 질문들을 붙들면 계단 장면을 짜릿한 볼거리로만 즐기지 않고, 음악이 누구의 목소리를 덮고 있는지와 그 음악을 듣는 내가 어디에 서 있는지를 묻게 된다.

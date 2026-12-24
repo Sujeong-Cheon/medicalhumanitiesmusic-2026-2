@@ -22,9 +22,11 @@ David’s illness narrative in *Shine* moves from the pressure of a restitution 
 I chose [La vita è bella](https://www.youtube.com/watch?v=KB99gDvxyFo&list=RDKB99gDvxyFo&start_radio=1), the soundtrack from the film *Life Is Beautiful*, as the song I would like to be played at my funeral. I believe that death should not always be viewed only as something sad or tragic, and that we should focus more on the life a person has lived rather than simply on its end. Through this music, I hope that people who remember me will think not only of the sadness of my death but also of the precious moments we shared and the beauty of life itself. Ultimately, I think this song is not only a way to mourn someone's death but also a way to celebrate and appreciate the life they lived.
 
 ## My Questions
-1. Q1:  Is David’s breakdown, driven to his mental and physical limits in order to meet the musical world’s and his father’s demands for “perfect performance,” a romantic fusion of genius and madness, or is it rather a wound inscribed upon the body by the violent standards of “normal achievement”? 'week 02'
-2. Q2: Amid the frenzied climax of Rachmaninoff’s Piano Concerto No. 3, is David’s suffering transcended and conquered through the beauty of music, or does music instead become a medium that aurally exposes and amplifies an inner collapse and sense of oppression that language cannot reach? 'week 06'
-3. Moving beyond the narrative of restoration and the pressure to achieve a “complete recovery,” through the eruption of a narrative of chaos, David’s journey of rediscovery as he returns to the piano with his wounds still unhealed: in what ways does it resemble the narrative of *[Hilary and Jackie*](./cho-kwangho.md)., which explores the experience of loss through its interplay with music, and in what ways does it take a different path? 'week13'
+1. Q1:  Is David’s breakdown, driven to his mental and physical limits in order to meet the musical world’s and his father’s demands for “perfect performance,” a romantic fusion of genius and madness, or is it rather a wound inscribed upon the body by the violent standards of “normal achievement”? `Week 2`
+2. Q2: Amid the frenzied climax of Rachmaninoff’s Piano Concerto No. 3, is David’s suffering transcended and conquered through the beauty of music, or does music instead become a medium that aurally exposes and amplifies an inner collapse and sense of oppression that language cannot reach? `Week 6`
+3. Moving beyond the narrative of restoration and the pressure to achieve a “complete recovery,” through the eruption of a narrative of chaos, David’s journey of rediscovery as he returns to the piano with his wounds still unhealed: in what ways does it resemble the narrative of *[Hilary and Jackie*](./cho-kwangho.md)., which explores the experience of loss through its interplay with music, and in what ways does it take a different path? `Week13`
+
+Holding onto these questions shifts David’s breakdown from a romanticized tragedy or a neat comeback story into a critical examination of how perfectionism wounds the body and how music can voice unhealed chaos. Comparing his return to the piano with Hilary and Jackie also reveals whether art offers genuine solidarity around loss or merely re-aestheticizes pain.
 
 
 # 샤인
@@ -41,6 +43,8 @@ I chose [La vita è bella](https://www.youtube.com/watch?v=KB99gDvxyFo&list=RDKB
 영화 《인생은 아름다워》의 OST인 [La vita è bella](https://www.youtube.com/watch?v=KB99gDvxyFo&list=RDKB99gDvxyFo&start_radio=1)를 내 장례식에서 연주하고 싶은 곡으로 선택했다. 죽음을 반드시 슬픔과 비극의 관점에서만 바라볼 필요는 없으며, 한 사람의 삶이 끝난다는 사실보다 그 사람이 살아온 시간 자체에 더 주목하고 싶기 때문이다. 이 음악을 통해 나를 기억하는 사람들이 죽음의 슬픔에만 머무르기보다 함께했던 소중한 순간들과 삶의 아름다움을 떠올렸으면 좋겠다. 결국 이 곡은 죽음을 애도하기 위한 음악인 동시에, 한 사람의 삶을 긍정하고 기념하기 위한 음악이라고 생각한다.
 
 ## 나의 질문
-1. Q1. 음악계와 아버지가 요구하는 '완벽한 연주'라는 규범을 충족하기 위해 정신적·신체적 한계까지 몰아붙여진 데이비드의 붕괴는, ‘천재성과 광기’의 낭만적 결합일까, 아니면 ‘정상적 성취’라는 폭력적 기준이 몸에 새긴 상처일까? 'week 02'
-2. Q2. 라흐마니노프 피아노 협주곡 3번의 광기 어린 절정 속에서 데이비드의 고통은 음악의 아름다움으로 승화되어 정복되었는가, 아니면 오히려 언어로는 닿을 수 없는 내면의 붕괴와 압박감을 청각적으로 폭로하고 증폭시키는 매체가 되었는가? 'week06'
-3. Q3. 완치라는 복원 서사의 압박 속에서 터져 나온 혼돈 서사를 지나, 상처를 안은 채 다시 건반 앞에 앉는 데이비드의 탐구 서사는 상실의 감각을 음악과 맞물려 풀어낸 [《힐러리와 재키》](./cho-kwangho.md).의 서사와 어떤 점에서 닮았고 어떤 점에서 다른 길을 걷고 있을까? 'week13'
+1. Q1. 음악계와 아버지가 요구하는 '완벽한 연주'라는 규범을 충족하기 위해 정신적·신체적 한계까지 몰아붙여진 데이비드의 붕괴는, ‘천재성과 광기’의 낭만적 결합일까, 아니면 ‘정상적 성취’라는 폭력적 기준이 몸에 새긴 상처일까? `Week 2`
+2. Q2. 라흐마니노프 피아노 협주곡 3번의 광기 어린 절정 속에서 데이비드의 고통은 음악의 아름다움으로 승화되어 정복되었는가, 아니면 오히려 언어로는 닿을 수 없는 내면의 붕괴와 압박감을 청각적으로 폭로하고 증폭시키는 매체가 되었는가? `Week 6`
+3. Q3. 완치라는 복원 서사의 압박 속에서 터져 나온 혼돈 서사를 지나, 상처를 안은 채 다시 건반 앞에 앉는 데이비드의 탐구 서사는 상실의 감각을 음악과 맞물려 풀어낸 [《힐러리와 재키》](./cho-kwangho.md).의 서사와 어떤 점에서 닮았고 어떤 점에서 다른 길을 걷고 있을까? `Week13`
+
+이 질문들을 붙들면 데이비드의 붕괴는 낭만화된 비극이나 깔끔한 재기 서사를 넘어, 완벽주의가 신체에 남기는 상처와 언어가 닿지 못하는 내적 혼돈을 드러내는 음악의 역할을 비판적으로 묻게 된다. 또한 그의 피아노 복귀를 힐러리 앤 재키와 나란히 놓아봄으로써, 예술이 상실에 대한 진정한 연대를 여는지 아니면 고통을 다시 미학화할 뿐인지 드러낼 수 있다.

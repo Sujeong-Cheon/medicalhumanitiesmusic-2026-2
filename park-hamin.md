@@ -10,7 +10,7 @@ ICD: F31
 
 # Next to Normal
 
-<img src="./park-hamin.png" alt="한여자가 산을바라보고있고 주위엔 음표가떠다님" style="width:50%;" />
+<img src="./park-hamin.png" alt="a girl, mountain, note" style="width:50%;" />
 
  The 2008 musical *Next to Normal* is about Diana, who has been living with bipolar disorder for 16 years, a condition marked by extreme mood swings between manic highs and deep depressive lows. The music was composed by Tom Kitt. In Act 1, Diana takes heavy medication that leaves her feeling completely numb, and she sings a song called ["I Miss the Mountains."](https://youtu.be/AqvynHKEMYw?si=-pDtFSe3RbGJbf95) Through the lyrics, she admits that she actually misses the dangerous emotional swings of her past. She compares those intense feelings to mountains, saying she would rather feel that pain than feel nothing at all. The music starts out very quiet with an acoustic guitar, but then it suddenly transitions into a loud rock sound. This sudden change mirrors the sharp emotional shifts of her illness and really shows the frustration she was holding inside. Rather than judging her condition from the outside, the song lets the patient speak for herself about the emotional emptiness left behind by her treatment. Because her anguish stems directly from the side effects of the drugs meant to stabilize her, her voice challenges the assumption that suppressing symptoms is always enough. It makes us realize that trying to cure a medical disease can sometimes take away a person's sense of being alive, showing us the real, everyday experience of her illness. In this way, the song clearly reveals the conflict between the actual effect of treatment and the quality of life experienced by the patient. This scene also connects with [another work](./song-yeonwoo.md) exploring the emotional impact of illness through music.
 
@@ -22,7 +22,7 @@ At my funeral, I would like [「Merry Christmas, Mr. Lawrence」](https://www.yo
 
 ## My Questions
 
-1. Q1: In Act 1's "I Miss the Mountains," when the quiet acoustic guitar suddenly erupts into an intense rock sound, does the music lay bare the raw pain Diana's medication suppressed, or does shaping it into a rock song aesthetically transform and soften it? `Week 6`
+1. Q1: Did Diana herself need to distinguish whether the rock sound is venting or sublimation, or is that a distinction needed only by those of us listening from the audience? `Week 6`
 2. Q2: If that rock sound both voices anguish and stylizes it into staged performance, what must narrative competence listen for—beyond the "disease" standard of symptom control—to receive Diana's voice as genuine testimony of "illness"? `Week 3`
 3. Q3: Placing Diana's lyric-driven, explosive refusal of numbness beside Chowon's wordless, regular piano performance of Chopin's "Waltz Op. 64 No. 1" in [*Marathon*](./lee-gyuhwa.md)—which risks making him appear merely as a "special person" for audiences to admire—when I encounter music shaped by illness or disability outside the stage, am I stopping at admiring hearing, or practicing Oliveros's listening toward the person behind the sound? `Week 8`
 
@@ -44,7 +44,7 @@ Why these questions matter: Holding on to these questions keeps me from consumin
 
 ## 나의 질문
 
-1. Q1: 1막 「I Miss the Mountains」에서 잔잔한 통기타 소리가 갑자기 강렬한 록 사운드로 터져 나올 때, 이 음악은 약물에 억눌린 다이애나의 고통을 있는 그대로 토로하는 것일까, 아니면 선율과 리듬의 형식에 담아 미학적으로 변형·승화시키는 것일까? `Week 6`
+1. Q1: 록 사운드가 토 로인지승화인지가르는일을 다이애나 자신도 필요로 했을까, 아니면 객석에서 듣는 우리에게만 필요한 구분일까? `Week 6`
 2. Q2: 만약 그 록 사운드가 고통의 직접적 표현이면서 동시에 양식화된 무대 음악이라면, 증상 통제라는 '질병'의 잣대를 넘어 다이애나의 목소리를 '질환'의 증언으로 받아들이기 위해 서사적 역량은 무엇을 어떻게 들어야 할까? `Week 3`
 3. Q3: 가사와 록 사운드로 무감각을 깨뜨리는 다이애나의 노래를, 가사 없는 규칙적인 쇼팽 「왈츠 Op. 64 No. 1」으로 내면을 드러내지만 관객에게 재능 있는 "특별한 사람"으로만 감탄될 위험도 지닌 [《말아톤》](./lee-gyuhwa.md)과 나란히 놓을 때, 일상에서 아픔이나 장애의 음악을 접하는 나는 감탄하고 지나가는 듣기에 머무는가, 아니면 그 소리 너머의 사람을 헤아리는 청취를 하고 있는가? `Week 8`
 
