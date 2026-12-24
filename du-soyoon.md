@@ -24,7 +24,7 @@ The song I want played at my funeral is *Years Are Like a Song* by Eason Chan, a
 
 I chose this piece because its elegant melody beautifully expresses the separation of soul from body, and it echoes the quest narrative framework — framing life's end as a meaningful passage rather than a final stop. Through it, I hope to convey the values and beliefs I cherished throughout my life to those who remain.
 
-For me, funeral music is just as much for the living as it is for the departed. I want my family and friends to hear this and regard their longing not merely as grief of farewell, but as a quiet promise connecting this world with the next, and to continue living their lives as brilliantly as possible.
+For me, funeral music is just as much for the living as it is for the departed. I want my family and friends to hear this and regard their longing not merely as grief of farewell, but as a quiet promise connecting this world with the next, and to continue living their lives as brilliantly as possible.(https://youtu.be/QSOnAEk2CJg?si=L1az_5iSBCdrIHfK)
 
 ## My Questions
 
@@ -60,7 +60,7 @@ These questions encourage me to listen to *Yo, también* not simply as backgroun
 
 이 곡의 우아한 선율이 영혼과 육체의 이별을 아름답게 표현한다고 생각해 선택했으며, 이는 죽음을 삶의 의미 있는 여정으로 받아들이는 탐구 서사의 관점과도 일치한다. 이를 통해 제가 평생 소중히 여겼던 삶의 가치와 신념을 남아 있는 사람들에게 전하고 싶습니다.
 
-장례 음악은 떠나는 사람만큼이나 남은 이들을 위한 것이라고 생각합니다. 가족과 친구들이 이 노래를 듣고 슬픔을 단순한 이별로만 받아들이기보다, 그리움을 이 세상과 저세상을 잇는 조용한 약속으로 여기고 앞으로의 삶을 더욱 찬란하게 살아가기를 바랍니다.
+장례 음악은 떠나는 사람만큼이나 남은 이들을 위한 것이라고 생각합니다. 가족과 친구들이 이 노래를 듣고 슬픔을 단순한 이별로만 받아들이기보다, 그리움을 이 세상과 저세상을 잇는 조용한 약속으로 여기고 앞으로의 삶을 더욱 찬란하게 살아가기를 바랍니다.(https://youtu.be/QSOnAEk2CJg?si=L1az_5iSBCdrIHfK)
 
 ## 나의 질문들
 
